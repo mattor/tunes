@@ -1,0 +1,1634 @@
+[
+  {
+    "tempo": 120,
+    "notation": "16e2 16d2 8#f 8#g 16#c2 16b 8d 8e 16b 16a 8#c 8e 2a 2-",
+    "artist": "Francisco Tárrega",
+    "title": "Nokia Tune"
+  },
+  {
+    "tempo": 120,
+    "notation": "c1 d1 e1 f1 g1 a1 b1 c2 d2 e2 f2 g2 a2 b2 c3 d3 e3 f3 g3 a3 b3",
+    "artist": "Unknown",
+    "title": "Full scale (whole tones)"
+  },
+  {
+    "tempo": 120,
+    "notation": "4c1 4#c1 4d1 4#d1 4e1 4f1 4#f1 4g1 4#g1 4a1 4#a1 4b1 4c2 4#c2 4d2 4#d2 4e2 4f2 4#f2 4g2 4#g2 4a2 4#a2 4b2 4c3 4#c3 4d3 4#d3 4e3 4f3 4#f3 4g3 4#g3 4a3 4#a3 4b3",
+    "artist": "Unknown",
+    "title": "Full scale (w half tones)"
+  },
+  {
+    "tempo": 90,
+    "notation": "16f2 16e2 8d2 16a#1 16a1 2f1 4- 8a1 8a1 16g1 8a1 4- 8- 16f2 16e2 8d2 16a#1 16a1 2f1 4- 8a1 8a1 16g1 8a1",
+    "artist": "2Pac",
+    "title": "All Eyez On Me"
+  },
+  {
+    "tempo": 90,
+    "notation": "8g1 16#a1 16g1 8d2 8d2 4- 4- 8g1 8.g1 8f1 8g1 4- 4- 8c2 8c2 8#a1 8a1 2g1 8f1 8g1 8a1 8f1 4d1 4- 8g1 16#a1 16g1 8d2 8d2 4- 4- 8.g1 16g1 8g1 4- 4- 8g1 16#a1 16g1 8d2 8d2 4- 8.g1 8f1 8g1 4- 4-",
+    "artist": "2Pac",
+    "title": "California Love"
+  },
+  {
+    "tempo": 112,
+    "notation": "16a1 16b1 2c2 2b1 8a1 16- 8g1 16- 4g1 8- 4d1 2g1 8f#1 16- 8e1 16- 8d1 2e1 4- 8- 16a1 16b1 2c2 2b1 8a1 16- 8g1 16- 4g1 8- 4d1 4g1 8- 8g1 8f#1 16- 8e1 16- 8d1 2e1",
+    "artist": "2Pac",
+    "title": "Changes"
+  },
+  {
+    "tempo": 90,
+    "notation": "4a1 8g1 16f1 4- 8- 4a1 8a#1 8a1 8g1 8f1 8g1 8a1 8- 4a1 8g1 16f1 4- 8- 4a1 8a#1 8a1 8g1 8f1 8g1 8a1 8- 4a1 8g1 16f1 4- 8- 4a1 8a#1 8a1 8g1 8f1 16g1",
+    "artist": "2Pac",
+    "title": "Dear Mama"
+  },
+  {
+    "tempo": 100,
+    "notation": "4a1 8- 4b1 4c2 8- 1a1 8- 4a1 4b1 4c2 8- 1a1 8- 4a1 4b1 4c2 8- 1d2 8- 4a1 4b1 8c2 4b1 4a1 8- 16e2 16c2 16d2 16b1 16c2 16a1 16b1 16g1 16a1 16b1 4a1",
+    "artist": "2Pac",
+    "title": "Hit 'm Up"
+  },
+  {
+    "tempo": 90,
+    "notation": "16a1 16b1 16c2 16b1 8a1 16e1 8- 16- 4c#1 2d1 16d2 16e2 16f2 16e2 8d2 8b1 8g1 16g1 16a1 16b1 16a1 8g1 16d1 8- 16- 4d1 4f1 4e1 4e1 4- 8- 16a1 16b1 16c2 16b1 8a1 16e1 8- 16- 4c#1 4d1 8- 16-",
+    "artist": "2Pac",
+    "title": "I Ain't Mad Atcha"
+  },
+  {
+    "tempo": 125,
+    "notation": "8.g2 8g2 16- 8g2 8c2 8c2 8d2 8d2 8.g2 8g2 16- 8g2 8#a2 8#a2 8c3 8c3 8.g2 8g2 16- 8g2 8c2 8c2 8d2 8d2 8.g2 8g2 16- 8g2 8#a2 8#a2 8c3 8d3",
+    "artist": "2Unlimited",
+    "title": "Get Ready"
+  },
+  {
+    "tempo": 140,
+    "notation": "4- 4e1 8e1 4- 4g1 8g1 4e1 8e1 4- 4g1 8g1 4e1 8e1 4- 4g1 8e1 4a1 4a1 4b1 4b1 2-",
+    "artist": "2Unlimited",
+    "title": "No Limit"
+  },
+  {
+    "tempo": 100,
+    "notation": "8- 16#a1 16#a1 16#g1 8#f1 8#d1 8#g1 8#g1 16#g1 16c2 16c2 16#c2 16#d2 16#c2 16#c2 16#c2 8#g1 8#f1 8#a1 8#a1 16#a1 16#g1 16#g1 16#a1 16#g1 16#a1 16#a1 16#g1 8#f1 8#d1 8#g1 8#g1 16#g1 16c2 16c2 16#c2 16#d2 16#c2 16#c2 16#c2 8#g1 8#f1 8#a1 8#a1",
+    "artist": "a-ha",
+    "title": "Take on me"
+  },
+  {
+    "tempo": 40,
+    "notation": "32f2 32#d2 32f2 8#d2 32#d2 32#d2 32f2 32g2 32f2 16.#d2 32- 16f2 8#d2 16#g2 32#g2 32#g2 32#g2 16g2 16.#d2 32- 8#a2 32#a2 32#a2 16#a2 16f2 16g2 8#g2 16g2 16g2 32g2 16g2 16d2 16#d2 8f2 16f2 8#d2 16#g2 32#g2 32#g2 32#g2 32g2 32#d2 32f2 16#d2",
+    "artist": "ABBA",
+    "title": "Mamma Mia"
+  },
+  {
+    "tempo": 112,
+    "notation": "8e3 8e3 8e3 8e3 8e3 8e3 16e2 16a2 16c3 16e3 8#d3 8#d3 8#d3 8#d3 8#d3 8#d3 16f2 16a2 16c3 16#d3 4d3 8c3 8a2 8c3 4c3 2a2 32a2 32c3 32e3 8a3",
+    "artist": "ABBA",
+    "title": "Money Money Money v1"
+  },
+  {
+    "tempo": 200,
+    "notation": "4a1 8b1 4c2 8a1 4b1 4c2 4- 4c2 8a1 4b1 4c2 4- 4b1 8a1 4c2 4.c2 16- 1a1",
+    "artist": "ABBA",
+    "title": "Money Money Money v2"
+  },
+  {
+    "tempo": 125,
+    "notation": "2- 16a1 16- 16a1 16- 8a1 16- 4a2 16g2 16- 2g2 16- 4- 8- 16g2 16- 16g2 16- 16g2 8g2 16- 4c2 16#a1 16- 4a2 8g2 4f2 4g2 8d2 8f2 16- 16f2 16- 16c2 8c2 16- 4a2 8g2 16f2 16- 8f2 16- 16c2 16- 4g2 4f2",
+    "artist": "Aerosmith",
+    "title": "I Don't Wanna Miss A Thing"
+  },
+  {
+    "tempo": 140,
+    "notation": "1c2 4- 8c2 8c2 8e2 8c2 8b1 1c2 4- 8- 8c2 8c2 8e2 8c2 8b1 1c2 8g1 4b1 8b1 4b1 4c2 1c2 2- 4- 8c2 8d2 8c2 16e2 16d2 1c2",
+    "artist": "Alice DJ",
+    "title": "Back In My Life"
+  },
+  {
+    "tempo": 140,
+    "notation": "8c2 8- 8c2 8a1 8- 8c2 8- 8c2 8- 8b1 8- 8g1 8g2 16- 8g2 16- 8e2 8c2 8- 8c2 8a1 8- 4c2 8c2 8- 8b1 8- 8g1 8f2 16- 8f2 16-",
+    "artist": "Alice DJ",
+    "title": "Better off Alone"
+  },
+  {
+    "tempo": 125,
+    "notation": "2- 4- 4b1 4a1 16#f1 4e1 4- 8- 8#f1 8#g1 4a1 8a1 8a1 4a1 8#c1 8d1 2e1 8- 8#f1 8#g1 2e1",
+    "artist": "All-4-One",
+    "title": "I Swear"
+  },
+  {
+    "tempo": 80,
+    "notation": "8c1 16d1 16e1 16d1 16e1 16#f1 16g1 16#f1 16g1 16a1 16g1 16e1 16a1 16b1 16c2 4b1",
+    "artist": "Andrea Bocelli & Sarah Brightman",
+    "title": "Time to Say Goodbye"
+  },
+  {
+    "tempo": 63,
+    "notation": "8#a1 16#a1 16#c2 16#a1 16#c2 8#a1 8#a1 16#a1 16b1 16#a1 16b1 8#a1 8#a1 16#a1 16#c2 16#a1 16#c2 8#a1 8#a1 16#a1 16b1 16#a1 16b1 8#a1 8#a1 16#a1 16#c2 16#a1 16#c2 8#a1 8#a1 16#a1 16b1 16#a1 16b1 8#a1 8#a1 16#a1 16#c2 16#a1 16#c2 8#a1 8#a1 16#a1 16b1 16#a1 16b1 8#a1 8#a1 16#a1",
+    "artist": "Ann Lee",
+    "title": "Two Times"
+  },
+  {
+    "tempo": 125,
+    "notation": "8#g2 8e2 8#g2 8#c3 4a2 4- 8#f2 8#d2 8#f2 8b2 4#g2 8#f2 8e2 4- 8e2 8#c2 4#f2 4#c2 4- 8#f2 8e2 4#g2 4#f2",
+    "artist": "Aqua",
+    "title": "Barbie Girl"
+  },
+  {
+    "tempo": 140,
+    "notation": "8#d1 8c2 8f1 8c2 8f1 8c2 8f1 8#d2 8f1 8#c2 8#a1 8#c2 8#a1 8#c2 8#g1 16#c2 16#d2 16e2 16f2 8c2 8f1 8c2 8f1 8c2 8f1 8#d2 8f1 8#c2 8#a1 8#c2 8#a1 8#c2 8#g1 8#a1 8f1 8c2 8f1 8c2 8f1 8c2 8f1 8#d2 8f1 8#c2 8#a1 8#c2 8#a1 8#c2 8#g1 16#c2",
+    "artist": "Aqua",
+    "title": "Lollipop"
+  },
+  {
+    "tempo": 140,
+    "notation": "8a1 8a1 8b1 4a1 16c2 8- 16- 16c2 8- 16- 8c2 8e2 8d2 4f1 4- 8g1 8g1 8a1 4g1 16a1 8- 16- 8c2 8- 8c2 8d2 8c2 4g1",
+    "artist": "ATB",
+    "title": "9PM"
+  },
+  {
+    "tempo": 160,
+    "notation": "8a1 8a1 8a1 8#a1 8a1 4f1 8a1 8a1 8a1 8a1 8#a1 8a1 4f1 8f1 8f1 8f1 4e1 4e1 4g1 4e1 4.f1 8- 8a1 8a1 8a1 8#a1 8a1 4f1 8a1 8a1 8a1 8a1 8#a1 8a1 4f1 8f1 8f1 8f1 4e1 4e1 4g1 4e1 4.f1",
+    "artist": "Avril Lavigne",
+    "title": "Sk&er Boy"
+  },
+  {
+    "tempo": 200,
+    "notation": "4#g1 32- 4#g1 4g1 4f1 4g1 2- 4- 4g1 4g1 4#g1 4#a1 4#d1 4- 2- 2- 4c1 2#d1 32- 4f1 4g1 2f1 32- 4#d1 4d1 2#d1 2-",
+    "artist": "Backstreet Boys",
+    "title": "As Long As You Love Me"
+  },
+  {
+    "tempo": 100,
+    "notation": "4a1 4g1 8f1 4e1 4d1 4- 4g1 4g1 4e1 8g1 8a1 4e1 4- 4a1 4g1 4f1 8e1 4d1 4- 4g1 4g1 4e1 8g1 8a1 4e1 4-",
+    "artist": "Baddiel and Skinner",
+    "title": "Three Lions"
+  },
+  {
+    "tempo": 125,
+    "notation": "8g2 16g2 16- 8g2 4g2 8g2 16- 4c2 8- 8c2 8- 8c2 16- 16- 8c2 16- 8c2 16- 4g2 16g2 16- 8g2 4g2 8g2 16- 4c2 8- 8c2 8- 8c2 16- 8c2 16- 8c2",
+    "artist": "Baha Men",
+    "title": "Who Let The Dogs Out"
+  },
+  {
+    "tempo": 140,
+    "notation": "8e1 8g1 4b1 4c2 4b1 4c2 4b1 4a1 4g1 4e1 2a1 2- 4e1 4g1 4b1 4c2 4b1 4c2 4b1 4a1 4g1 4e1 2a1",
+    "artist": "Basement Jaxx",
+    "title": "Red Alert"
+  },
+  {
+    "tempo": 113,
+    "notation": "4f1 4f1 8#a1 8c2 2#g2 2f2 4f1 4f1 8#a1 8c2 2#g2 2f2 4f1 4f1 8#a1 8c2 2#g2 2f2 4#g2 8#g2 4#g2 4#g2 4f2 4#d2 2f2 4#g2 8#g2 4#g2 4#g2 4f2 4#d2 2f2 2#g2 4#g2 4#g2 4f2 4#d2 2f2 2#g2 4f2 4#g2 4f2 4#d2 2f2 2g2 1g2 2g2 4f2 1g2 4#g2",
+    "artist": "Beatles",
+    "title": "Come Together"
+  },
+  {
+    "tempo": 125,
+    "notation": "16c2 4c2 16d2 4#d2 16d2 2#d2 16d2 2#d2 4g2 4f2 16#d2 4d2 16c2 4d2 16c2 2d2 16c2 4#a1 16c2 2d2 16f2 4#d2 16d2 4c2 16#a1 4c2 16#a1 2c2 16#a1 4#g1 16#a1 4c2 4c2 16c2 4c2 16d2 8d2 8c2 4b1 1g2 4c2 4g2 4e2 4c2 4#a1 16d2 4f2 4a2 16#a2 4a2",
+    "artist": "Buggles",
+    "title": "Happy Together"
+  },
+  {
+    "tempo": 113,
+    "notation": "4c2 4c2 4c2 4c2 8c2 4c2 4c2 4c2 4c2 4c2 4#d2 2c2 8#a1 2#g1 8c2 8b1 4c2 8b1 8c2 8b1 2c2 8#g1 4#c2 4#c2 4#c2 8#c2 1c2 4#d2 4#d2 8#d2 4#d2 4#d2 4#c2 4c2 4#a1 2#c2 4c2 2#a1 8c2 4#c2 4#d2 4#d2 4#d2 4#d2 4#d2 4#c2 4c2 4#a1 2#c2 4c2",
+    "artist": "Beatles",
+    "title": "Help"
+  },
+  {
+    "tempo": 71,
+    "notation": "16#a1 16#a1 8#a1 16#a1 8c2 8g1 4#a1 8#a1 16#d2 4f2 32f2 16g2 16g2 4g2 16f2 8f2 16#d2 2#d2 16#a1 16g2 4g2 8#g2 16g2 8g2 4f2 16g2 16f2 8f2 2#d2 16#a1 8#a1 16#a1 8c2 8g1 4#a1 8#a1 16#d2 4f2 32f2 16g2 16g2 4g2 16f2 16f2 8#d2 16#d2 4#d2 16#a1 16g2 4g2",
+    "artist": "Beatles",
+    "title": "Let It Be"
+  },
+  {
+    "tempo": 125,
+    "notation": "8#a1 8b1 2#c2 8#a1 8#g1 8#a1 2#f1 8#a1 8#a1 8#g1 8#f1 2#d1 8#a1 8#a1 1#g1 4#c2 4#c2 4#c2 8#c2 8#d2 8#g1 8#g1 8#g1 8#g1 2#g1 8#g1 8#g1 4#g1 2#g1 8#f1 8#f1 8#f1 8#f1 2#f1 4#c2 4#c2 4#c2 8#c2 8#d2 8#g1 8#g1 8#g1 8#g1 2#g1 8#g1 8#g1 4#g1 2#g1 8#f1 8#f1",
+    "artist": "Beatles",
+    "title": "Yellow Submarine"
+  },
+  {
+    "tempo": 112,
+    "notation": "1b1 4b1 4#c2 4d2 1b1 8b1 8#c2 2d2 4d2 8#c2 4b1 16#c2 16b1 1a1 8a1 4b1 2c2 8c2 4b1 8b1 4a1 8a1 4#g1 8#g1 8e1 4#f1 8#g1 16#g1 8#f1 2e1 8f1 8#f1 8#g1 4a1 8a1 8#c1 2#g1 8a1 16a1 16#g1 1#f1 8#g1 8a1 4b1 8b1 8#g1 4b1 16b1 16#c2 8b1",
+    "artist": "Bee Gees",
+    "title": "How Deep Is Your Love"
+  },
+  {
+    "tempo": 225,
+    "notation": "4f1 4g1 4- 4#a1 4- 4- 8f1 4- 4- 8d1 4c1 4d1 4f1 4- 4c1 4d1 4- 4f1 4- 4- 8c1 4d1 4- 4f1 4- 8g1 4#a1",
+    "artist": "Bee Gees",
+    "title": "Staying Alive"
+  },
+  {
+    "tempo": 125,
+    "notation": "8e2 8#d2 8e2 8#d2 8e2 8b1 8d2 8c2 4a1 8- 8c1 8e1 8a1 4b1 8- 8e1 8#g1 8b1 4c2 8- 8e1 8e2 8#d2 8e2 8#d2 8e2 8b1 8d2 8c2 4a1 8- 8c1 8e1 8a1 4b1 8- 8e1 8c2 8b1 4a1",
+    "artist": "Beethoven",
+    "title": "Für Elise"
+  },
+  {
+    "tempo": 125,
+    "notation": "4g1 4g1 4g1 4g1 4f1 8f1 8#d1 8f1 8#d1 4c1 4g1 8g1 8g1 4g1 8g1 8g1 4b1 8g1 4g1 8e1 8d1 8f1 4e1 4d1",
+    "artist": "Betty Everett",
+    "title": "Shoop Shoop Song"
+  },
+  {
+    "tempo": 125,
+    "notation": "8#g1 4g1 8f1 4#c1 8#g1 4g1 8f1 4f1 8#g1 4g1 8f1 4#c1 8#c1 8f1 8g1 4#g1 4g1 4f1 8c2 4#a1 8#g1 4f1 8c2 4#a1 4#g1 4#a1 16#g1 4f1 8f1 8#g1 8f1 4#a1 4b1 4#a1",
+    "artist": "Billie Piper",
+    "title": "Day and Night"
+  },
+  {
+    "tempo": 160,
+    "notation": "4a1 4f1 4- 8- 4e1 4f1 2- 4#a1 4f1 4- 8- 4e1 4f1 2- 8a1 8a1 8a1 8- 4a1 8- 4a1 8#a1 8a1 16- 32- 4g1 8- 16- 8g1 8g1 4g1 8f1 16- 32- 8f1 4#a1 8#a1 4a1 4f1",
+    "artist": "Blink 182",
+    "title": "All The Small Things"
+  },
+  {
+    "tempo": 80,
+    "notation": "8#d2 8#f2 8#g2 8#g2 8#g2 4#c2 2b2 8#d2 8#f2 8#d2 8#c2 2b1 8#g2 16b2 16b2 16b2 16c2 2#c2 2#c2 8#g2 16b2 16b2 16b2 16c2 2#c2 2#c2 8b2 8b2 8#g2 4#c2 2b2 2#g2 4#c2 2b2 2#g2 8#d2 8#f2 8#g2 8#g2 8#f2 8#g2 2#a2 8#d2 8#f2 8#g2 16#g2 16#f2 2#g2 8#d2 8#f2",
+    "artist": "Blockster",
+    "title": "You Should be Dancing"
+  },
+  {
+    "tempo": 125,
+    "notation": "8g2 8e2 8b1 8g2 8e2 8b1 8#f2 8e2 8b1 8#f2 8e2 8b1 8d2 8c2 8g1 8d2 8c2 8g1 8e2 8d2 8a1 8e2 8d2 8a1  8e2 16a1",
+    "artist": "Bomfunk MC's",
+    "title": "Freestyler"
+  },
+  {
+    "tempo": 200,
+    "notation": "2- 2#d2 2- 4#d2 4e2 4#f2 2#c2 2- 4#c2 4#d2 4e2 2b1 2- 2b1 2#c2 4#d2 4e2 4#d2 2#c2 4b1 2#a1",
+    "artist": "Britney Spears",
+    "title": "Sometimes"
+  },
+  {
+    "tempo": 100,
+    "notation": "2d2 2e2 4a1 2a2 4g2 8#f2 2e2 4#f2 4g2 2#f2 4e2 4d2 4#c2 2d2 4#c2 1b1 1a1 1d2 2e2 4a1 2a2 4g2 8#f2 2e2 4#f2 4g2 2#f2 4e2 4d2 4#c2 2d2 4#c2 4#c2 2d2 4e2 2#f2 2e2 1d2",
+    "artist": "Celine Dion",
+    "title": "My Heart Will Go On"
+  },
+  {
+    "tempo": 80,
+    "notation": "16c1 16#d1 8f1 16g1 16.f1 16f1 32#d1 32f1 8.#d1 32- 16#d1 16#d1 8c1 8g1 16f1 2#d1 16- 32- 32f1 8.g1 32- 32f1 4g1 8f1 8g1 8#a1 8.#d1 16f1 8#d1 32- 32f1 8g1 32- 32#d1 16f1 32g1 32#d1 16f1 32#d1 32#d1 16f1 16#d1 4.c1 16- 16c1 16.#d1 16f1 32- 16f1 16.f1 32#d1",
+    "artist": "Christina Aguilera",
+    "title": "Beautiful"
+  },
+  {
+    "tempo": 100,
+    "notation": "8d2 8e2 8f2 8e2 8e2 8d2 4#a1 8d2 8e2 8f2 8e2 8e2 8d2 4a1 8- 16d2 16e2 8f2 8e2 8e2 8d2 8e2 8d2 8- 16d2 16d2 8#c2 8d2 8e2 4d2",
+    "artist": "Christina Aguilera",
+    "title": "Genie In A Bottle"
+  },
+  {
+    "tempo": 90,
+    "notation": "16#d1 16#g1 8#a1 8b1 8#a1 16#g1 16b1 32#a1 32b1 4#a1 16#g1 16#g1 8#g1 16#d1 8e1 8#d1 16e1 32#d1 32e1 4#d1 8- 16#g1 16#a1 16b1 8#c2 16#a1 16b1 8#g1 16#a1 16#f1 8#g1 8#d1 16e1 32#d1 32e1 4#d1 8- 16-",
+    "artist": "Christina Aguilera",
+    "title": "Infatuation"
+  },
+  {
+    "tempo": 112,
+    "notation": "8c2 8#a1 8- 16f1 16f1 16g1 16g1 16f1 16f1 8g1 8- 8c2 8#a1 8- 8f1 8g1 8#a1 8g1 8- 8c2 8#a1 8- 16f1 16f1 8g1 8c2 8#a1 16g1 16g1 8d1 8g1 8d1 8g1 8#a1 8a1 8g1 8- 8c2 8#a1",
+    "artist": "Christina Aguilera ft. Redman",
+    "title": "Dirty"
+  },
+  {
+    "tempo": 225,
+    "notation": "4b1 4- 4b1 4b1 4- 8b1 4- 4- 4b1 4a1 4b1 4a1 4g1 4e1 4- 4- 8b1 4- 4g1 4a1 4g1 4a1 4- 4b1 4- 4b1 4b1 4- 8g1",
+    "artist": "Chubby Checker",
+    "title": "Let's Twist Again"
+  },
+  {
+    "tempo": 200,
+    "notation": "2f2 8#d2 8f2 8#g2 2c2 8- 8#a1 8c2 8#d2 2#g1 8- 8g1 8#g1 8c2 2f1 4g1 4#g1",
+    "artist": "Daft Punk",
+    "title": "Da Funk"
+  },
+  {
+    "tempo": 125,
+    "notation": "4d2 4#c2 8- 8a1 8b1 8a1 8b1 8a1 4#c2 8b1 4a1 8#c2 8e2 4#f2 8- 8a1 8b1 8a1 8b1 8a1 4#c2 8b1 4a1 8- 4d2 4#f2 8- 8a1 8b1 8a1 8b1 8a1 8b1 8a1 4#c2 8- 8a1 8a1 8a1 8a1 8a1 8- 8a1 8a1 8a1 4a1 4#f1",
+    "artist": "Daft Punk",
+    "title": "Digital Love"
+  },
+  {
+    "tempo": 112,
+    "notation": "4c1 4#d1 4.f1 4c1 4#d1 8#f1 4f1 4- 4c1 4#d1 4.f1 4#d1 4c1 2- 8- 4c1 4#d1 4.f1 4c1 4#d1 8#f1 4f1 4- 4c1 4#d1 4.f1 4#d1 4c1 4-",
+    "artist": "Deep Purple",
+    "title": "Smoke on the Water"
+  },
+  {
+    "tempo": 112,
+    "notation": "8g2 8- 8g2 16g2 8g2 16g2 8g2 8a2 8a2 8g2 8- 8g2 16g2 8g2 16g2 8g2 8a2 8a2 8c3 8- 8a2 8- 8a2 8- 8a2 8-",
+    "artist": "Depeche Mode",
+    "title": "Can´t Get Enough"
+  },
+  {
+    "tempo": 80,
+    "notation": "8e2 16c2 16a1 16g1 8d2 8c2 8d2 16c2 8d2 16c2 8e2 8.e2 16d2 8d2 16c2 8d2 16c2 8d2 16c2 8e2 8c2 16-  8d2 8c2 8d2 8c2 8d2 8c2 8e2 16a1 16d2 16c2 16d2 16c2 8d2 16c2 16d2 16c2 8.a1 8-",
+    "artist": "Destiny's Child",
+    "title": "Bug A Boo"
+  },
+  {
+    "tempo": 180,
+    "notation": "8#c2 8#c2 8#c2 8#c2 4#g1 8#g1 8a1 4- 8- 8#g1 4a1 4b1 8#g1 8#g1 8#g1 8#g1 8#g1 8#g1 4#g1 4a1 4- 8-  8#g1 8#g1 8#g1 8#c2 8#c2 8#c2 8#c2 8#g1 8#g1 8#g1 8a1 4- 8- 8#g1 4a1 4b1 4#g1 8#g1 8#g1 8#g1 8#g1  4#g1 4#g1 4#f1 4e1 4#d1 2#c1",
+    "artist": "Destiny's Child",
+    "title": "Jumpin Jumpin"
+  },
+  {
+    "tempo": 70,
+    "notation": "16g2 16g2 8g2 16f2 16#d2 4#d2 16#a1 16c2 16#d2 16c2 8f2 8c2 16#a1 16c2 16#d2 16c2 8f2 8c2 16#a1 16c2 16#d2 16c2 8#d2 16g2 16g2 16#a2 16g2 16f2 16#d2 4#d2",
+    "artist": "Destiny's Child",
+    "title": "Say My Name"
+  },
+  {
+    "tempo": 140,
+    "notation": "8b1 8- 8b1 8- 8#a1 8- 8#a1 8- 8a1 8- 8a1 8- 8a1 8- 8e1 8- 8a1 8- 8a1 8- 8a1 8- 8e1 8- 8g1 8- 8g1 8- 8g1 8- 8e1 8- 8b1 8- 8b1 8- 8#a1 8- 8#a1 8- 8a1 8- 8a1 8- 8a1 8- 8e1 8- 8a1 8- 8a1 8- 8a1 8- 8e1 8- 8g1 8- 8g1 8- 8g1 8- 8e1",
+    "artist": "DJ Jean",
+    "title": "The Launch"
+  },
+  {
+    "tempo": 140,
+    "notation": "8c2 8- 8c2 8a1 8- 8c2 8- 8c2 8- 8b1 8- 8g1 8g2 16- 8g2 16- 8e2 8c2 8- 8c2 8a1 8- 4c2 8c2 8- 8b1 8- 8g1 8f2 16- 8f2 16- 8e2",
+    "artist": "DJ Jurgen Feat. Alice Deejay",
+    "title": "Better Off Alone"
+  },
+  {
+    "tempo": 140,
+    "notation": "4.#d2 16- 16#d2 16- 4.f2 16- 16f2 16- 4.g2 32- 4.g2 16- 4- 4g2 4#g2 4.#a2 32- 16#a2 16- 4.#a2 16- 4#g2 4.g2 16- 4.f2 4- 4c2 4.#d2 16- 16#d2 16- 4.f2 16- 16f2 16- 4.g2 16- 4.g2 16- 4- 4f2 4#d2 4f2 2d2",
+    "artist": "Dj Sammy & Yanou ft. DO",
+    "title": "Heaven"
+  },
+  {
+    "tempo": 90,
+    "notation": "8a1 16- 16a1 8d2 8d2 8a1 16- 16a1 8c2 8c2 8a1 16- 16a1 8c2 8c2 8a1 8c2 8a1 8c2 8a1 16- 16a1 8c2 8c2 8g1 8g1 8c2 8c2 8a1 16- 16a1 8c2 8c2 8a1 8a1 8c2 16c2",
+    "artist": "DMX",
+    "title": "Ruff Ryder's Anthem"
+  },
+  {
+    "tempo": 140,
+    "notation": "8b2 16g2 16a2 8b2 8d3 8c3 8b2 8a2 8g2 8a2 16f2 16a2 8c3 8f3 16d3 16c3 16#a2 16g2 8#g2 8g2 8#g2 16g2 16a2 8b2 8#c3 16b2 16a2 16g2 16f2 8e2 8f2 1a2 4a2",
+    "artist": "Doors",
+    "title": "Light My Fire"
+  },
+  {
+    "tempo": 90,
+    "notation": "8b1 8#c2 8#c2 8#c2 8#c2 8#c2 8#c2 4#c2 8#c2 8#d2 8#d2 8#d2 8b1 4#c2 8#a1 8b1 8#c2 8#c2 8#c2 8#c2 8#c2 4#c2 32a1 8#a1 8#a1 8#g1 8#g1 2#g1 4#c2 4#f2 4#d2 8#d2 8#f2 8#f2 8#f2 8#f2 8f2 8#d2 4#c2 4#c2 4#f2 4#d2 8#d2 8#f2 8#f2 8#f2 8#f2 8f2 8#d2 4#c2",
+    "artist": "Dr.Bombay",
+    "title": "Calcutta"
+  },
+  {
+    "tempo": 71,
+    "notation": "16g2 16g2 8g2 16f2 16f2 8f2 2g2 8g2 8g2 8f2 8f2 2f2 16f2 16g2 8g2 16f2 16f2 8f2 16f2 2g2 8g2 8g2 8g2 16f2 16f2 16f2 16#d2 2c2 16g2 16g2 8g2 16f2 16#d2 8#d2 16f2 2g2 16#d2 16g2 16g2 8g2 8f2 8#d2 2#d2 16#d2 16f2 16f2 16f2 16f2 16f2 16#d2",
+    "artist": "Eagles",
+    "title": "Hotel California"
+  },
+  {
+    "tempo": 140,
+    "notation": "4a1 4#a1 8g1 8#a1 8c2 8f1 8a1 4#a1 8g1 8#a1 8d2 4#d2 8d2 8c2 4#a1 8g1 8#a1 8c2 8f1 8a1 4#a1 8g1 8#a1 8d2 4#d2 8d2 8c2 4#a1 8g1 8#a1 8c2 8f1 8a1 4#a1 8g1 8#a1 8d2 4#d2 8d2 8c2 4#a1 8g1 8#a1 8a1 8f1 8f1 2g1",
+    "artist": "Eiffel 65",
+    "title": "Blue v1"
+  },
+  {
+    "tempo": 100,
+    "notation": "8d2 8#f1 8b1 8d2 8e2 8a1 8#c2 4d2 8b1 8d2 8#f2 8g2 8b1 8#f2 8e2 8d2 8#f1 8b1 8d2 8e2 8a1 8#c2 4d2 8b1 8d2 8#f2 8g2 8b1 8#f2 1e2 8d2 8#f1 8b1 8d2 8e2 8a1 8#c2 4d2 8b1 8d2 8#f2 8g2 8b1 8#f2 8e2 8d2 8#f1 8b1 8d2 8e2",
+    "artist": "Eiffel 65",
+    "title": "Blue v2"
+  },
+  {
+    "tempo": 80,
+    "notation": "4b1 4b1 4b1 8a1 2b1 8g1 8a1 8b1 4g1 4e2 4e2 8f2 4e2 8d2 4e2 8d2 8e2 8d2 4d2 8g1 4g1 4g1 4c2 8b1 4a1 8g1 2e1 8e1 8g1 8a1 8b1 8c2 4d2 2d2 8g1 8a1 8b1 4g1 8e2 4e2 4f2 8e2 8d2 8d2 8e2 4d2 8d2 4d2 4g1 4a1",
+    "artist": "Elton John",
+    "title": "Candle In The Wind"
+  },
+  {
+    "tempo": 70,
+    "notation": "16#d1 16f1 16f1 32#d1 16#g1 16f1 32f1 32#d1 32#d1 16f1 16f1 16#d1 4- 16#d1 16f1 16f1 32#d1 16#g1 16f1 16.#d1 16f1 16f1 16#d1 16c1 4- 16#d1 16f1 16f1 32#d1 16#g1 16.#g1 16f1 32#g1 32f1 16#g1 32#g1 32f1 32#g1 16f1 16.#g1 16c1 32#d1 16f1 16#g1 16f1 4- 32c2 16c2 16#g1 16f1",
+    "artist": "Elvis vs JXL",
+    "title": "A little Less Conversation"
+  },
+  {
+    "tempo": 140,
+    "notation": "8e1 8f1 8a1 4c2 4b1 4f1 4c2 4b1 8e1 8f1 8a1 4c2 8b1 8a1 4f1 4d2 8c2 8d2 2e2 8- 4a1 2#g1 8#g1 8a1 8b1 8#g1 2a1",
+    "artist": "Eminem",
+    "title": "Cleaning Out My Closet"
+  },
+  {
+    "tempo": 225,
+    "notation": "4a2 8- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 4f2 8- 8d1 4- 8d1 4- 8d1 4- 4g2 8- 8d1 4- 4c3 8#a2 4a2 8g2 4a2 8- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 8d1 4- 4f2 8- 8d1 4- 8d1 4- 8d1 4- 4g2 8- 8d1 4- 4c3 8#a2 4a2 8g2 4a2",
+    "artist": "Eminem",
+    "title": "Lose Yourself"
+  },
+  {
+    "tempo": 112,
+    "notation": "8c2 8#d2 8g1 8#g1 4c2 8- 8#g1 4g1 8- 8#g1 16g1 16#g1 8g1 8#f1 8g1 8c2 8#d2 8g1 8#g1 4c2 8- 8#g1 4g1 8- 8#g1 16g1 16#g1 8g1 8#f1 8g1 8c2 8#d2 8g1 8#g1 4c2 8- 8#g1 4g1 8- 8#g1 16g1 16#g1 8g1 8#f1 8g1",
+    "artist": "Eminem",
+    "title": "Real Slim Shady"
+  },
+  {
+    "tempo": 180,
+    "notation": "4#g1 8g1 4f1 4#g1 8g1 8#g1 8g1 4f1 8- 4f1 8f1 8#d1 4f1 8#d1 4f1 8#d1 8f1 8#d1 4f1 4#d1 4- 4#g1 8g1 4f1 4#g1 8g1 8#g1 8g1 4f1 8- 8#g1 8#g1 8#g1 4g1 4f1 8f1 8#g1 4g1 8f1 8f1 8f1 4f1 2g1 4e1 4c1",
+    "artist": "Eminem",
+    "title": "Sing for the Moment"
+  },
+  {
+    "tempo": 63,
+    "notation": "16#g1 16.#d2 16#d2 16#d2 16e2 16.#c2 16b1 32.#d2 16b1 8.#c2 16#a1 16.b1 16.#d2 16.#a1 16.#d2 8.#g1 16#g1 16#d2 16.#d2 16.#d2 16.e2 16.#c2 8b1 8#d2 4#c2 16b1 16.#f2 16.#g2 16.#d2 16#c2 8#d2",
+    "artist": "Eminem",
+    "title": "Stan"
+  },
+  {
+    "tempo": 112,
+    "notation": "8d2 8#a2 8a2 8g2 4d2 4- 8d2 8c2 8d2 8f2 8d2 8- 4- 8d2 8c2 8d2 8c2 8#a1 8- 4- 8#a1 8a1 8f1 4g1 4- 8- 8d2 8#a2 8a2 8g2 8d2 8- 4- 8d2 8c2 8d2 8f2 4d2 4- 8d2 8c2 8d2 8c2 8#a1 8- 4- 8#a1 8a1 8f1 8g1",
+    "artist": "Eminem",
+    "title": "Without Me"
+  },
+  {
+    "tempo": 100,
+    "notation": "4- 8b1 8g1 4d2 8d2 8b1 16a1 4g1 2- 4- 8c2 8c2 8b1 8a1 8g1 4b1 2a1",
+    "artist": "Eric Clapton",
+    "title": "Tears In Heaven"
+  },
+  {
+    "tempo": 125,
+    "notation": "4- 8- 16b2 16a2 4b2 4e2 4- 8- 16c3 16b2 8c3 8b2 4a2 4- 8- 16c3 16b2 4c3 4e2 4- 8- 16a2 16g2 8a2 8g2 8#f2 8a2 4g2 8- 16#f2 16g2 4a2 8- 16g2 16a2 8b2 8a2 8g2 8#f2 4e2 4c3 2b2 4- 16b2 16c3 16b2 16a2 1b2",
+    "artist": "Europe",
+    "title": "The Final Countdown"
+  },
+  {
+    "tempo": 140,
+    "notation": "8d2 8.d2 8.c2 8c2 8.c2 8.b1 8b1 8.b1 8.c2 8c2 8b1 8c2 8- 8d2 8.d2 8.c2 8c2 8.c2 8.b1 8b1 8.b1 8.c2 8c2 8b1 8c2 8- 8d2 8.d2 8.e2 8e2 8.e2 8.b1 8b1 8.b1 8.c2 8c2 8b1 8c2 8- 8d2 8.d2 8.e2 8e2 8.e2 8.b1 8b1 8.b1 8.c2 8c2 8b1",
+    "artist": "Faithless",
+    "title": "God is a DJ"
+  },
+  {
+    "tempo": 140,
+    "notation": "16- 8a1 8a1 4f1 8a1 8a1 4g1 8a1 4f1 4.a1 4- 8a1 8a1 4f1 8a1 4g1 4a1 4c2 4- 4.#a1 8a1 4.g1 8f1 8g1 8f1 4#d1 4- 4c2 4.#a1 8a1 4.g1 8f1 8g1 8f1 4.#d1 8f1 8g1 4f1",
+    "artist": "Farnham, John",
+    "title": "You're The Voice"
+  },
+  {
+    "tempo": 225,
+    "notation": "8g2 4- 8#f2 4- 4b1 8e2 8d2 8c2 8a1 8g1 4#f1 4g1 8a1 8d1 8b1 4g1 4b1 4d2 4g1 4b1 4d2 8g2 4- 8#f2 4- 4b1 8e2 8d2 8c2 8a1 8g1 4#f1 4g1 8b1 4a1 4b1 8a1 4- 4g1 8g1",
+    "artist": "Felix Mendelssohn",
+    "title": "Wedding March"
+  },
+  {
+    "tempo": 70,
+    "notation": "8b1 32b1 16b1 2e2 8a1 8a1 4d2 8b1 32b1 32b1 16b1 8a1 16g1 8a1 8a1 4b1 8b1 32b1 32b1 8e2 8g2 8#f2 16d2 2b1 8a1 32a1 8a1 16a1 8a1 16g1 8a1 8a1 8b1 8d2 32b1 16a1 8a1 32g1 8a1 2b1 16d1 8b1 8c2 4d2 16b1 8a1 8#g1 4#g1 4a1 4#g1 4e1 4#g1 2e1 32a1 2b1 4b1 4a1 8e1 8b1 8b1 8#c2 2a1 8#f1 8#f1 8b1",
+    "artist": "Fools Garden",
+    "title": "Lemon Tree"
+  },
+  {
+    "tempo": 225,
+    "notation": "4#g1 8- 4#d1 8- 4#g1 8- 4#d1 8- 4#g1 4#d1 4#a1 8- 4#d1 8- 4#a1 8- 4#d1 8- 4#a1 8#a1 4#a1 1#g1 4- 8#g1 8- 8#g1 8#d1 8- 8#d1 8- 8#c1 8- 8#c1 8#c1 8- 8#d1 4c1",
+    "artist": "Fragma",
+    "title": "You're Alive"
+  },
+  {
+    "tempo": 90,
+    "notation": "4- 8e2 4f2 4g2 8a2 4a2 8g2 4d2 4g2 4- 8- 8a2 4g2 8f2 8e2 8e2 8f2 2c2 4- 8e2 4f2 4g2 8a2 4a2 8g2 4a2 4b2 8b2 8c3 8b2 16a2 8g2 16a2 2a2 2a2",
+    "artist": "Fugees",
+    "title": "Killing Me Softly v1"
+  },
+  {
+    "tempo": 90,
+    "notation": "8f1 4#f1 4#g1 8#a1 4#a1 8#g1 4#d1 2#g1 8#a1 4#g1 8#f1 8f1 8f1 8#f1 2#c1 8f1 4#f1 4#g1 8#a1 4#a1 8#g1 4#a1 4c2 8c2 8#c2 8c2 16#a1 8#g1 16#a1 2#a1 2#a1",
+    "artist": "Fugees",
+    "title": "Killing Me Softly v2"
+  },
+  {
+    "tempo": 125,
+    "notation": "16f2 16- 16#g2 16- 16f2 16- 8f3 8f2 8#g2 8f2 8#d2 8- 8#d2 4#c2 8- 8#c2 8#d2",
+    "artist": "Garbage",
+    "title": "I think I'm paranoid"
+  },
+  {
+    "tempo": 225,
+    "notation": "8d1 4c1 4#c1 8d1 4c1 4#c1 4d1 4c1 4d1 4c1 4d1 8f1 8d1 4c1 4#c1 8d1 4c1 4#c1 4d1 4c1 4d1 4c1 4d1 8f1",
+    "artist": "Guns 'N Roses",
+    "title": "Paradise City"
+  },
+  {
+    "tempo": 225,
+    "notation": "4c2 4b1 4c2 4a1 4c2 4b1 4c2 4a1 4c2 4b1 4c2 4g1 4c2 4b1 4c2 4g1 4b1 4a1 4b1 4g1 4b1 4a1 4b1 4g1 4b1 4a1 4b1 4g1 4b1 4a1 4b1 4g1",
+    "artist": "Haddaway",
+    "title": "What is Love"
+  },
+  {
+    "tempo": 80,
+    "notation": "8b1 4d2 4e2 8e2 4e2 8d2 4d2 4b1 4b1 4d2 4e2 4e2 4e2 8d2 4d2 2b1 8b1 8d2 4d2 4c2 4c2 4b1 4b1 4a1 4a1 4g1 2b1 4b1 4b1 4a1 4g1 8b1 4b1 4e2 4e2 4g2 4g2 4e2 2e2 8e2 4g2 8d2 8e2 2b1 8d2 8b1 8a1 8g1 8a1 8b1",
+    "artist": "Harry Nilsson",
+    "title": "Without You"
+  },
+  {
+    "tempo": 100,
+    "notation": "8#g1 2a1 8b1 2c2 8#g1 8a1 8b1 8c2 8f2 8e2 8a1 8c2 8e2 2#d2 16d2 16c2 16a1 8g1 1a1 8#g1 2a1 8b1 2c2 8#g1 8a1 8b1 8c2 8f2 8e2 8c2 8e2 8a2 1#g2 8#g1 2a1 8b1 2c2 16#g1 8a1 8b1 8c2 8f2 8e2 8a1 8c2 8e2 2#d2 8d2 16c2 16a1",
+    "artist": "Henry Mancini",
+    "title": "Pink Panter"
+  },
+  {
+    "tempo": 160,
+    "notation": "4e1 4e1 8e1 8f1 8e1 8d1 4e1 4e1 8e1 8f1 8e1 8d1 4e1 8e1 4e1 4e1 4g1 4a1 8e1 2d1 4e1 4e1 8e1 8f1 8e1 8d1 4e1 4e1 8e1 8f1 8e1 8d1 4e1 8e1 4e1 4e1 4g1 4a1 2a1",
+    "artist": "Holly Valance",
+    "title": "Down Boy"
+  },
+  {
+    "tempo": 70,
+    "notation": "16g2 16f2 16g2 16d2 16#a1 16d2 8g1 16g2 16f2 16g2 16d2 16#a1 16d2 8g1 16g2 16a2 16#a2 32g2 16#a2 32g2 16#a2 16a2 32f2 16a2 32f2 16a2 16g2 16f2 16d2 16f2 8g2",
+    "artist": "Hot Butter",
+    "title": "Popcorn"
+  },
+  {
+    "tempo": 125,
+    "notation": "8e1 16#f1 16#f1 8#f1 4#f1 8e1 8e1 8e1 8e1 16g1 16g1 8g1 4g1 8#f1 8#f1 8#f1 8e1 16#f1 16#f1 8#f1 4#f1 8e1 8e1 8e1 8e1 16g1 16g1 8g1 4g1 8#f1 8#f1 8#f1",
+    "artist": "James Bond",
+    "title": "Tomorrow Never Dies"
+  },
+  {
+    "tempo": 225,
+    "notation": "8#f1 8#d1 4- 4- 4- 4- 8f1 8d1 4- 4- 4- 4- 4#c1 4#c1 4- 4#d1 4- 4f1 4- 8#f1 4#d1 8#d1 4- 4#d1",
+    "artist": "Jamiroquai",
+    "title": "Virtual Insanity"
+  },
+  {
+    "tempo": 160,
+    "notation": "8g1 16- 16g1 4e1 4g1 4c1 4- 4d1 4e1 4- 8g1 16- 16g1 4e1 4g1 4b1 4- 4c2 4d2 4- 8c2 16- 16c2 8a1 4c2 8- 4g2 4- 4e2 4g1 4- 8c2 16- 16c2 8a1 4c2 8- 4g2 4- 4e2 4d2 4- 8g2 16- 16g2 8e2 4g2 8- 4c2",
+    "artist": "Jay-Z",
+    "title": "Hard Knock Life"
+  },
+  {
+    "tempo": 100,
+    "notation": "8#g1 4b1 4e2 4#c2 8b1 4#c2 1#g2 4#g2 8e2 4#d2 1b2 8a2 4#g2 1e2 8#g1 4b1 4e2 4#c2 8b1 4#c2 1#g2 4#g2 8e2 4#d2 1b2 8a2 4#g2 1e2 8b2 4#c2 2e2 8#g2 4a2 2#c2 8#f2 4#c2 1#g2 8b2 4#c2 2e2 8#g2 4a2 2#c2 8#f2 4#c2 1#g2 8#g1 4b1 4e2 4#c2",
+    "artist": "Jean-Michel Jarre",
+    "title": "Oxygene"
+  },
+  {
+    "tempo": 125,
+    "notation": "32#g2 32- 32#g2 16- 32- 32#g2 16- 32- 32#f2 32- 32#g2 2- 16- 32- 32#a2 32- 32#a2 16- 32- 32#a2 16- 32- 32b2 32- 32#c3 2- 16- 32- 32b2 32- 32#d3 16- 32- 32#c3 16- 32- 32b2 32- 16#g2 2- 16- 16#a2 32#c3 16- 32- 32#a2 16- 32- 16#g2 16g2 2- 16- 32#g2 32- 32#g2 16- 32- 32#g2 16- 32- 32#f2 32- 32#g2 2- 16- 32- 32#a2 32- 32#a2 16- 32- 32#a2 16- 32- 32b2 32- 32#c3 2- 16- 32- 32b2 32- 32#d3 16- 32- 32#c3 16- 32- 32b2 32- 16#g2",
+    "artist": "Jennifer Lopez",
+    "title": "J.Lo - Jenny From The Block"
+  },
+  {
+    "tempo": 125,
+    "notation": "8#f3 8#f3 8#f3 8#f3 4g3 8#f3 4e3 8e3 8a3 4#f3 4d3 2-",
+    "artist": "Jingle",
+    "title": "Coca Cola"
+  },
+  {
+    "tempo": 125,
+    "notation": "8e1 8g1 4- 8e1 8g1 4- 8e1 8a1 8a1 8a1 8a1 4g1 8d1 8d1 8f1 8f1 8f1 8d1 8f1 8f1 8f1 8d1 4a1 8a1 4g1 8e1",
+    "artist": "Jody Bernal",
+    "title": "Que Si, Que No"
+  },
+  {
+    "tempo": 160,
+    "notation": "4g1 4#a1 4#a1 4#a1 4#a1 4d1 4d1 8d1 8d1 4d1 4#d1 4#d1 4#d1 2- 4#d1 4f1 4g1 4#a1 4#a1 4#a1 4#a1 4d1 4d1 4d1 4d1 4#d1 4#d1 4f1 4g1 4f1 2- 4g1 4#a1 4#a1 4#a1 4#a1 4d1 4d1 8d1 8d1 4d1 4#d1 4#d1 4#d1 2- 4#d1 4f1 4g1 4#a1 4#a1 4#a1 4#a1 4d1 4d1 4d1 4d1 4#d1 4#d1 4f1 4g1 4f1 2- 4g1 4#a1 4#a1 4#a1 4#a1 4d1 4d1 8d1 8d1 4d1 4#d1 4#d1 4#d1 2- 4#d1 4f1 4g1 4#a1 4#a1 4#a1 4#a1 4d1 4d1 4d1 4d1 4#d1 4#d1 4f1 4g1 4f1",
+    "artist": "Kelly Rowland",
+    "title": "Stole"
+  },
+  {
+    "tempo": 140,
+    "notation": "8g2 8e2 4- 8- 8e2 8f2 8g2 4e3 4e3 2c3 8g2 8e2 2- 8e2 8f2 8e2 4g2 4g2 2f2 8f2 8d2 4- 8- 8d2 8e2 8f2 8g2 8e2 4- 8- 8e2 8#f2 8e2 8d2 8g2 8- 8e2 8#f2 8d2 8- 8a2 8.g2 16#f2 8g2 8a2 8g2 8f2 8e2 8d2 8c2",
+    "artist": "Kenneth Alford",
+    "title": "Colonel Bogey"
+  },
+  {
+    "tempo": 200,
+    "notation": "4e1 4a1 4- 4a1 4e1 4a1 4e1 4- 4e1 4c2 4- 4b1 4a1 2- 4c1 4f1 4- 4f1 4c1 4f1 4c1 4- 4c1 4a1 4- 4g1 4f1",
+    "artist": "Kraftwerk",
+    "title": "Radio Activity"
+  },
+  {
+    "tempo": 80,
+    "notation": "2#g2 8c2 2#c2 4g2 8#g2 4#a2 8c2 8#a1 2#g1 2f2 8#g1 2g1 8f2 16e2 8f2 2g2 2#g2 8c2 2#c2 4g2 8#g2 4#a2 8c2 8#a1 2#g1 2f2 8#g1 2g1 8f2 8e2 8f2 2g2 8#a1 8c2 8c2 4c2 4#c2 2#a2 8#a1 8#a2 8#a2 4#a2 4c2 4#a2 8#g2 4g2 2#g2 8c2 8c2 4c2",
+    "artist": "Lauren Christy",
+    "title": "The Color Of The Night"
+  },
+  {
+    "tempo": 63,
+    "notation": "8a2 8c2 8e2 8a2 8b2 8e2 8c2 8b2 8c3 8e2 8c2 8c3 8#f2 8d2 8a2 8#f2 8e2 8c2 8a2 4c2 8e2 8c2 8a1 8g1 8g1 8a1 4a1",
+    "artist": "Led Zeppelin",
+    "title": "Stairway to Heaven"
+  },
+  {
+    "tempo": 180,
+    "notation": "4f2 8f2 8f2 4f2 8f2 8f2 8f2 8f2 8f2 8f2 8f2 8a2 8c2 8c2 4f2 8f2 8f2 4f2 8f2 8f2 8f2 8f2 8f2 8f2 8d2 8c2 4- 4f2 8f2 8f2 4f2 8f2 8f2 8f2 8f2 8f2 8f2 8f2 8a2 4- 2.c3 4a2 8c3 8a2 8f2 4- 2-",
+    "artist": "Los Del Rio",
+    "title": "Macarena"
+  },
+  {
+    "tempo": 140,
+    "notation": "16#a1 8#a1 16#a1 8#a1 16#a1 8c2 16c2 8#a1 16- 8#a1 4c2 8#a1 8- 16#a1 8#a1 16#a1 8#a1 16#a1 8c2 16c2 8#a1 16- 8#a1 4c2 8#a1 8- 16#a1 8#d2 16#d2 8d2 16d2 4c2 16#a1 16- 8#a1 4c2 8#a1 8- 16#a1 8#d2 16#d2 8d2 16d2 4c2 16#a1 16- 8#a1 4c2 8#a1",
+    "artist": "Lou Bega",
+    "title": "Mambo Nr5"
+  },
+  {
+    "tempo": 125,
+    "notation": "2g2 4f2 8f2 8f2 8e2 32d2 16- 32- 8c2 8d2 4- 8g2 32g2 16- 32- 32g2 16- 32- 32g2 16- 32- 32g2 16- 32- 32g2 16- 32- 32f2 16- 32- 32f2 16- 32- 32f2 16- 32- 32f2 16- 32- 8e2 32d2 16- 32- 8c2 8g1",
+    "artist": "Madonna",
+    "title": "American Pie"
+  },
+  {
+    "tempo": 100,
+    "notation": "4d2 4d2 8d2 4d2 4#d2 8f2 4g2 1f2 8f2 4g2 4g2 8f2 4#a2 4f2 4#d2 2d2 8d2 8#d2 8f2 4c2 2c2 8c2 8d2 8#d2 4#a1 2#a1 8#a1 8c2 8#a1 4d2 2f2 8f1 8f1 8f1 4g1 1#a1 32#c2 4d2 4d2 8d2 2d2 8d2 8d2 4d2 8d2 4d2 4c2 8#a1 4c2 1f1",
+    "artist": "Madonna",
+    "title": "Don't Cry For Me Argentina"
+  },
+  {
+    "tempo": 180,
+    "notation": "4d2 8c2 8#a1 4c2 4#a1 8.c2 16c2 8c2 8#c2 8#a1 4g1 8g1 8#a1 4d2 8c2 8#a1 4c2 4#a1 2- 8g1 8#a1 4d2 8#a1 8c2 4- 8a1 8c2 8d2 8c2 8#a1 4g1 8g1 8#a1 4d2 4#a1 4c2 4#a1 4f2 4e2 4- 8#a1 4d2 4#a1 4c2 4#a1 4f2 4e2",
+    "artist": "Madonna",
+    "title": "Music"
+  },
+  {
+    "tempo": 225,
+    "notation": "4c2 4c2 4g2 4c2 4#g2 4c2 4g2 4c2 4#g1 4#g1 4#d2 4f2 4g1 4g1 4d2 4#d2 4- 4c2 4c2 4g2 4c2 4#g2 4c2 4g2 4c2 4#g1 4#g1 4#d2 4f2 4g1 4g1 4d2 4#d2",
+    "artist": "Marilyn Manson",
+    "title": "Sweet Dreams"
+  },
+  {
+    "tempo": 100,
+    "notation": "8c1 8f1 8a1 8.c2 16a1 8a1 8a1 8a1 4a1 8#a1 8.c2 16a1 8g1 8a1 8#a1 8c1 8e1 8g1 8.#a1 16g1 8g1 8g1 8g1 4g1 8a1 8.#a1 16g1 8f1 8g1 8a1 8c1 8f1 8a1 8.c2 16a1 8a1 8a1 8a1 4a1 8#a1 8.c2 16a1 8#a1 8c2 4d2 8d2 8e2 8f2 16f2 8e2 16e2 8d2 8f2 8c2 8c2 8d2 8c2 16#a1 8a1 16a1 8g1 4f1",
+    "artist": "Theme",
+    "title": "Match of The Day"
+  },
+  {
+    "tempo": 80,
+    "notation": "4c3 8c3 16b2 16c3 16d3 16c3 16b2 16a2 8c3 16c3 16a2 4c3 8c3 16b2 16c3 16a2 16g2 16e2 16f2 2g2 16g2 16f2 16e2 16d2 16e2 16f2 16g2 16a2 4g2 4g2 16g2 16a2 16b2 16a2 16g2 16f2 16e2 16d2 16e2 16d2 8c2 8c2 16c2 16d2 8e2 8f2 4d2 2g2",
+    "artist": "Maurice Ravel",
+    "title": "Bolero"
+  },
+  {
+    "tempo": 160,
+    "notation": "8g1 4- 8f1 8g1 4- 8f1 8g1 8f1 8g1 4- 8f1 8g1 8d1 8#d1 4- 8d1 8#d1 4- 8d1 8#d1 8d1 8#d1 4- 8d1 8#d1 8f1 8g1 4- 8f1 8g1 4- 8f1 8g1 8f1 8g1 4- 8f1 8g1 8a1 8#a1 16- 8#a1 16- 8a1 8#a1 16- 8#a1 16- 8c2 8d2",
+    "artist": "Mauro Picotto",
+    "title": "Komodo"
+  },
+  {
+    "tempo": 112,
+    "notation": "4e1 8e1 8e2 8g2 8#a1 4a1 8e2 4e1 8e1 8e2 8g2 8#a1 4a1 8e2 4e1",
+    "artist": "Metallica",
+    "title": "Enter Sandman v1"
+  },
+  {
+    "tempo": 225,
+    "notation": "8d1 4d2 4f2 4#g1 8g1 4d2 8d1 4d2 4f2 4#g1 8g1 4d2 8d1 4d2 4f2 4#g1 8g1 4d1 8f1 4d1 4e1 4d1 4e1 4f1 4e1 8d1",
+    "artist": "Metallica",
+    "title": "Enter Sandman v2"
+  },
+  {
+    "tempo": 150,
+    "notation": "16g1 16#f1 16e1 16b1 16#a1 16#g1 16g1 16f1 4e1 4- 8e1 8b1 8f2 8e2 16e1 16b1 8g2 8f2 8e2 8e1 8b1 8f2 8d2 16g1 16a1 8d2 8f1 8d2",
+    "artist": "Metallica",
+    "title": "Harvester of Sorrow"
+  },
+  {
+    "tempo": 225,
+    "notation": "8e1 4g1 4b1 4g2 4e2 4- 4e2 8#f2 4e2 4d2 4- 8d2 4- 8e1 4g1 4b1 4g2 4e2 4- 4e2 8#f2 4e2 4d2",
+    "artist": "Michael Jackson",
+    "title": "Beat it"
+  },
+  {
+    "tempo": 125,
+    "notation": "8a1 16a1 16a1 16g1 16a1 8b1 8b1 8- 16a1 16b1 8c2 8c2 8- 16b1 16c2 8b1 4g1 8a1 8- 8a1 16a1 16a1 16g1 16a1 8b1 8b1 8- 16a1 16b1 8c2 8c2 8- 16b1 16c2 8b1 4g1",
+    "artist": "Michael Jackson",
+    "title": "Smooth criminal"
+  },
+  {
+    "tempo": 225,
+    "notation": "16g2 16- 16g2 16- 4#d3 8- 16.#d3 8- 32- 16c2 16- 16d3 16- 16#d3 16- 4d3 8- 8c3 8- 16c2 16- 32g2 16- 16g2 16- 8.#d3 16- 4#d3 16d3 16- 16.#d3 32- 16d3 16- 16.#d3 32- 4d3 8- 8.c3 16- 16c2 16- 8.c3 16- 8.g3 16- 16g3 16- 16g3 16- 32#f3 16- 16#f3 16- 8f3 8- 4#d3 8- 8.c3 16- 16c2 16- 8.c3 16- 8.g3 16- 16g3 16- 16g3 16- 32#f3 16- 16#f3 16- 8f3 8- 8.#d3 8- 4c3 16c2 16- 16.c3",
+    "artist": "Missy Elliot",
+    "title": "Work It"
+  },
+  {
+    "tempo": 62,
+    "notation": "16c2 16#d2 16f2 16#f2 16f2 16#d2 16f2 16#f2 16f2 16#d2 16c2 16#d2 16#d2 16#d2 4c2 8c2 16f2 4#d2 16f2 16#f2 16f2 16#f2 16#d2 2c2 8c2 16f2 8#d2 16#d2 16f2 16#f2 16f2 16#f2 16#d2 2c2 8c2 16f2 4#d2 16f2 16#f2 16f2 16#f2 16#d2 2c2 8c2 16f2 8#d2 16#d2 16f2 16#f2 16f2",
+    "artist": "Mousse T",
+    "title": "Horny 99"
+  },
+  {
+    "tempo": 225,
+    "notation": "8g1 8c2 8g2 4g1 8c2 8g2 4#d2 8d2 8c2 8#g1 8c2 8#d2 4#g1 8#a1 8f2 4#d2 8d2 8c2 8g1 8c2 8g2 4g1 8c2 8g2 4#d2 8d2 8c2 8c2 8d2 8#d2 4c2 8f2",
+    "artist": "Mr.President",
+    "title": "Coco Jamboo"
+  },
+  {
+    "tempo": 90,
+    "notation": "8c2 8d2 8f1 8g1 2g1 8f1 4c2 16#a1 8c2 2d2 8c2 8d2 4f1 16#a1 4#a1 8g1 2f1 8c2 8d2 8g1 8#a1 2#a1 8f1 4c2 16#a1 16c2 16d2 2d2 8c2 8d2 8g1 8#a1 4#a1 8g1 2f1 8f1 4#d1 8#a1 2#a1 8#d1 4f1 8c2 2d2 4#a1 8a1 2#a1 8#a1 8a1 8a1 8#a1",
+    "artist": "N Sync",
+    "title": "I Drive Myself Crazy"
+  },
+  {
+    "tempo": 100,
+    "notation": "8e1 8e1 8#f1 8e1 8#f1 4.e1 8e1 8e1 8e1 8e1 8#f1 4e1 8g1 4g1 8g1 8g1 8g1 4g1 8g1 16g1 16g1 8g1 8#f1 4a1 16a1 16#f1 4e1 8e1 8e1 8#f1 8e1 8#f1 4.e1 8e1 8e1 8e1 8e1 8#f1 4e1 8g1 4g1 8g1 8g1 8g1 4g1",
+    "artist": "Nelly",
+    "title": "Hot in Here"
+  },
+  {
+    "tempo": 90,
+    "notation": "8f1 8a1 16f1 8d1 8a1 8.g1 4- 16e1 16f1 8g1 16e1 8c1 8g1 8.f1 4- 16f1 16g1 8a1 16f1 8d1 8a1 4g1 16- 16e1 16f1 16e1 16f1 8g1 16e1 8c1 8g1 8.f1 4- 8f1 8a1 16f1 8d1 8a1 16a1 16#a1 8.g1 8- 16e1 16f1 8g1 16e1 8c1 8g1 8.f1 4-",
+    "artist": "Nelly Ft. Kelly",
+    "title": "Dilemma"
+  },
+  {
+    "tempo": 225,
+    "notation": "8c1 8c1 8#c1 8d1 4- 4- 8f1 8d1 8f1 8d1 8d1 8#c1 8c1 8g1 8c1 8c1 4- 4- 8g1 8c1 8#c1 8d1 4- 4- 8f1 8d1 8f1 8d1 8d1 8#c1 8c1 8g1 8c1 8c1 4- 4- 8g1",
+    "artist": "Nirvana",
+    "title": "Come as You Are"
+  },
+  {
+    "tempo": 160,
+    "notation": "4g1 2g1 4d1 4g1 2a1 2d1 4b1 4a1 4b1 4c2 2b1 4a1 4g1 2g1 4#f1 4e1 4#f1 4g1 4a1 4b1 2#f1 4.e1 8d1 2.d1",
+    "artist": "Traditional",
+    "title": "Oh Come All Ye Faithful"
+  },
+  {
+    "tempo": 160,
+    "notation": "4c1 4f1 4f1 4f1 4g1 8a1 8g1 8a1 8#a1 4c2 4a1 4#a1 8a1 8f1 4g1 4g1 2.f1 4c1 4f1 4f1 4f1 4g1 8a1 8g1 8a1 8#a1 4c2 4a1 4#a1 8a1 8f1 4g1 4g1 2.f1",
+    "artist": "Traditional",
+    "title": "Oh Little Town Of Bethlehem"
+  },
+  {
+    "tempo": 90,
+    "notation": "16c2 16b1 16a1 8b1 8.c2 8- 16- 8e2 8e2 8e2 4.g2 4- 8a1 8e2 8d2 8e2 8d2 16e2 8d2 16e2 16a1 16- 8g1 8e2 8d2 8e2 8d2 16e2 8d2 16e2 8a1",
+    "artist": "Outkast",
+    "title": "Ms. Jackson"
+  },
+  {
+    "tempo": 180,
+    "notation": "8a2 8c3 8a2 4a2 8- 8a2 8c3 16- 16e3 8d3 8c3 4a2 8- 8c3 8d3 16- 16g2 8#f2 8g2 8d3 8- 8d3 8- 8d3 8- 4#c3 8e3 8- 4d3 8-",
+    "artist": "Parla et Pardoux",
+    "title": "Liberte"
+  },
+  {
+    "tempo": 125,
+    "notation": "8.f2 8c3 8c3 16c3 4f2 8c3 8c3 8.f2 8c3 8c3 16c3 4f2 8c3 8c3 8.f2 8c3 8c3 16c3 4f2 8c3 8c3 8.f2 8c3 8c3 16c3  4f2 8c3 8c3 4c3 4#a2 4#g2 4g2 4c3 4#a2 4#g2 4g2",
+    "artist": "Paul Johnson",
+    "title": "Get Get Down"
+  },
+  {
+    "tempo": 225,
+    "notation": "4a1 4b1 8c2 2- 4e1 4#f1 8g1 2- 4d2 4c2 8a1 4a1 4b1 8c2 2- 4e1 4#f1 8g1 2- 4d2 4- 8c2",
+    "artist": "Paul McCartney",
+    "title": "Live And Let Die"
+  },
+  {
+    "tempo": 180,
+    "notation": "16b1 16- 16#f2 16- 2#f2 32- 4e2 4#d2 16#c2 16- 2#c2 4b1 4#a1 4#g1 16- 4#d2 4b1 4b1 4#d2 4#c2 16b1 16- 16#f2 16- 2#f2 32- 4e2 4#d2 16#c2 16- 2#c2 4b1 4#a1 16#g1 16- 4#g1 8-",
+    "artist": "Paul Van Dyke",
+    "title": "We're Alive"
+  },
+  {
+    "tempo": 90,
+    "notation": "8c2 8#d2 8.g2 32#d2 32f2 4g2 8f2 8#d2 8c2 8#d2 8.g2 32#d2 32f2 8.g2 16#d2 8f2 8#d2 8c2 8#d2 8.g2 32#d2 32f2 4g2 8f2 4.#d2 8d2 16#d2 8d2 16#d2 4d2 16- 32f2 32#d2 8d2 8#d2 8.g2 32#d2 32f2 4g2 8f2 8#d2 8c2 8#d2 8.g2 32#d2 32f2 8.g2 16#d2 8f2 8#d2 8c2 8#d2 8.g2 32#d2 32f2 4g2 8f2 4.#d2 8d2 16#d2 8d2 16#d2 4d2",
+    "artist": "Pink",
+    "title": "Family Portrait"
+  },
+  {
+    "tempo": 63,
+    "notation": "2d2 8#c2 8d2 4#c2 4a1 8#f1 4b1 2#f1 8a1 2d2 8e2 8#f2 4a2 4#f2 16b1 2b1 4b1 4a1 8b1 4a1 4g1 4g2 4#f2 8g2 4#f2 4e2 4#f2 4d2 8g2 4#f2 4d2 8g2 4f2 4d2 8g2 4f2 2d2 8c2 8a1",
+    "artist": "Queen",
+    "title": "We Are The Champions"
+  },
+  {
+    "tempo": 125,
+    "notation": "8e1 16- 16e1 8g1 8b1 8a1 8g1 8a1 8g1 8d1 16- 16d1 8#f1 8a1 8g1 8#f1 8e1 8- 8e1 16- 16e1 8g1 8b1 8a1 8g1 8a1 8g1 8d1 16- 16d1 8#f1 8a1 8g1 8b1 8e2",
+    "artist": "Rick Garcia",
+    "title": "Another Party"
+  },
+  {
+    "tempo": 160,
+    "notation": "16a1 8- 16- 4a1 16- 32- 8f1 8g1 16#a1 8- 16- 16#a1 8- 16- 4a1 4- 8- 16a1 8- 16- 4a1 16- 32- 8f1 8e1 8g1 8- 8g1 8- 4f1 4- 8- 16a1 8- 16- 4a1 8- 8f1 8g1 16#a1 8- 16- 16#a1 8- 16- 4a1 4- 8- 16a1 8- 16- 4a1 8- 8f1 8e1 16g1 8- 16- 8g1 8- 4f1 8-",
+    "artist": "Ricky Martin",
+    "title": "Livin La Vida Loca"
+  },
+  {
+    "tempo": 112,
+    "notation": "8- 4f3 1- 4#g3 8g3 4#d3 1- 4#g3 8g3 4c3 1- 4#g3 8g3 4#g2 1- 16f2 16g2 16#g2 16c3 4f3 1- 4#g3 8g3 4#d3 1- 16#c3 16c3 4#c3 8c3 4#g2 2- 4g2 4#g2 8c3 4f2",
+    "artist": "Robert Miles",
+    "title": "Children"
+  },
+  {
+    "tempo": 140,
+    "notation": "8g2 8d2 8#a2 8a2 8c3 8a2 8f2 8g2 8d2 8#a2 8a2 8c3 8a2 8f2 8#a2 8f2 8d3 8c3 8d3 8c3 8a2 8#a2 8g2 8#a2 8a2 8#a2 8a2 8f2",
+    "artist": "Sash",
+    "title": "Equador"
+  },
+  {
+    "tempo": 140,
+    "notation": "8c2 16b1 8- 16g1 8- 8c2 8b1 16e1 8- 16- 8c2 16b1 8- 16a1 8- 8c2 8b1 16a1 8- 16- 8c2 16b1 8- 16g1 8- 8c2 8b1 16e1 8- 16- 8c2 16b1 8- 16a1 8- 8c2 8b1 16a1",
+    "artist": "Scoop",
+    "title": "Drop It v1"
+  },
+  {
+    "tempo": 140,
+    "notation": "16g1 16a1 16g1 8c2 8- 8c2 16a1 8b1 16- 8b1 16- 16g1 16a1 16g1 8a1 8- 8a1 16c2 8a1 16- 8a1 16- 16g1 16a1 16g1 8c2 8- 8c2 16a1 8b1 16- 8b1 16- 16g1 16a1 16g1 8a1 8- 8a1 16c2 8a1 16- 8a1",
+    "artist": "Scoop",
+    "title": "Drop It v2"
+  },
+  {
+    "tempo": 140,
+    "notation": "8d2 8#d2 8e2 4c3 8e2 4c3 8e2 2c3 8c3 8d3 8#d3 8e3 8c3 8d3 4e3 8b2 4d3 2c3 4- 8d2 8#d2 8e2 4c3 8e2 4c3 8e2 2c3 8- 8a2 8g2 8#f2 8a2 8c3 4e3 8d3 8c3 8a2 2d3",
+    "artist": "Scott Joplin",
+    "title": "Entertainer"
+  },
+  {
+    "tempo": 140,
+    "notation": "8d1 8e1 4f1 8g1 4f1 4e1 4d1 4c1 2d1 8d1 8c1 2d1 8d1 8e1 4f1 8g1 4f1 4e1 4c1 4e1 2d1",
+    "artist": "Seal",
+    "title": "Kiss From a Rose"
+  },
+  {
+    "tempo": 80,
+    "notation": "16.c1 32- 32#c1 32- 4.#d1 8- 16- 16.#d1 32- 16#d1 16- 8#d1 8c1 4#a1 16#g1 16- 4c1 16c1 16- 8c1 16.#a1 32- 16#d1 16#a1 8.c1 16- 16#d1 16- 8#d1 8- 8#c1 8- 32#a1 16- 32- 8#a1 8#c1 16c1 16#a1 8#g1 8- 16#g1 16- 8#g1",
+    "artist": "Shakira",
+    "title": "Underneath Your Clothes"
+  },
+  {
+    "tempo": 112,
+    "notation": "16#g1 4.#g1 16#f1 4.- 16a1 4.a1 16#g1 4.- 16#g1 4.#g1 4e1 4#f1 4#f1 4#f1 4e1 4#c1 16#c1 4.e1 4e1 4#c1 4#c1 4e1 4#c1 4- 16b1 4.b1 4b1 4b1 4a1 4#g1 4- 16#g1 4.#g1 16#f1 4.- 16a1 4.a1 16#g1 4.- 16#g1 4.#g1 4e1 4#f1 4#f1 4#f1 4e1 4#c1 16#c1 4.e1 4e1 4#c1 4#c1 4e1 4#c1 4- 16b1 4.b1 4b1 4b1 4a1 4#g1",
+    "artist": "Shakira",
+    "title": "Whenever Wherever"
+  },
+  {
+    "tempo": 160,
+    "notation": "4.g1 8a1 4g1 2.e1 4.g1 8a1 4g1 2.e1 2d2 4d2 2.b1 2c2 4c2 2.g1",
+    "artist": "Traditional",
+    "title": "Silent Night"
+  },
+  {
+    "tempo": 125,
+    "notation": "8c1 8- 8d1 8- 4#d1 8#a1 8- 4#g1 4g1 2f1 8#g1 16#g1 16#g1 16#g1 16g1 8f1 16#d1 16c1 8- 8g1 8- 4g1 16g1 16f1  16#d1 8g1 4- 8#d1 4g1 8#d1 8f1 2c1",
+    "artist": "Sisqo",
+    "title": "Thong Song"
+  },
+  {
+    "tempo": 160,
+    "notation": "8e2 8e2 8e2 8e2 4e2 8d2 8c2 8a1 2c2 8- 8c2 8d2 8e2 8e2 8e2 8e2 8e2 8e2 8d2 8c2 8a1 2c2 8- 8c2 8c2 8d2 8d2 8d2 8b1 8c2 8d2 8e2 16- 16e2 16f2 16f2 8e2 8d2 8c2 8b1 8c2 8d2",
+    "artist": "South Park",
+    "title": "Uncle F**ka"
+  },
+  {
+    "tempo": 80,
+    "notation": "8b1 8b1 8b1 16b1 4a1 2b1 8b1 8b1 8d2 16d2 2b1 16d2 16d2 16d2 8c2 8c2 16c2 16b1 16b1 16b1 8a1 8a1 16g1 8b1 8b1 8b1 16c2 2b1 2e2 2#f2 4g2 2b2 2#f2 2g2 2a2 4b2 2b2 4a2 2g2 2e2 8#f2 16g2 4#f2 2d2 8e2 16#f2 4e2 2c2 8d2 16c2",
+    "artist": "Spice Girls",
+    "title": "Viva Forever"
+  },
+  {
+    "tempo": 125,
+    "notation": "16g1 16g1 16g1 16g1 8g1 8a1 8g1 8e1 8- 16c1 16d1 16c1 8d1 8d1 8c1 4e1 4- 8g1 8g1 8g1 8a1 8g1 8e1 8- 4c2 8c2 8b1 8g1 8a1 16b1 16a1 4g1",
+    "artist": "Spice Girls",
+    "title": "Wanna Be"
+  },
+  {
+    "tempo": 100,
+    "notation": "4e1 4e1 4e1 8c1 16- 16g1 4e1 8c1 16- 16g1 4e1 4- 4b1 4b1 4b1 8c2 16- 16g1 4#d1 8c1 16- 16g1 4e1 8-",
+    "artist": "Starwars",
+    "title": "Imperial March"
+  },
+  {
+    "tempo": 180,
+    "notation": "4f1 16- 4f1 16- 4a1 16- 8a1 32- 4d2 16- 8d1 32- 8d2 32- 8d1 32- 8d2 32- 8d1 32- 8d2 32- 8d1 32- 4f1 16- 4f1 16- 4a1 16- 8a1 32- 4d2 16- 8d1 32- 8d2 32- 8d1 32- 8d2 32- 8d1 32- 8d2 32- 8d1 32-",
+    "artist": "Storm",
+    "title": "Time to Burn"
+  },
+  {
+    "tempo": 160,
+    "notation": "8g1 8#a1 8b1 8c2 8c2 8c2 8#a1 8g1 8g1 8#a1 8b1 8c2 8c2 8c2 8#a1 8g1 8g1 8#d2 8e2 8f2 8f2 8f2 8#d2 8c2 8c2 8#d2 8e2 8f2 8f2 8f2 8#d2 8c2 8c2 8#a1 8b1 8c2 8c2",
+    "artist": "Surfaris",
+    "title": "Wipeout"
+  },
+  {
+    "tempo": 112,
+    "notation": "8d1 8e1 8f1 8- 8f1 16f1 8f1 16- 8e1 8d1 8c1 8c1 8d1 8e1 8d1 8- 8d1 8e1 8f1 16- 32- 8e1 8f1 8g1 16- 32- 8f1 16- 32a1 8- 16- 2a1 4- 8d1 16c1 8d1 16- 8c1",
+    "artist": "Survivor",
+    "title": "Eye Of The Tiger"
+  },
+  {
+    "tempo": 125,
+    "notation": "16.g1 8- 16g1 8e1 4.g1 8- 4a1 2.f1 16.g1 8- 16g1 8e1 4.g1 8- 2.d1 16.g1 8- 16g1 8e1 4.g1 8- 4a1 2.f1 2g1 2b1 2.c2",
+    "artist": "Theme",
+    "title": "Teletubbies"
+  },
+  {
+    "tempo": 125,
+    "notation": "4#d1 8c2 4#a1 4#g1 4g1 16#g1 4f1 4g1 1#d1 4c2 8#c2 4#d2 16#d2 4#d2 4c2 4#a1 4c2 8#c2 4#a1 1c2 4#c2 4#d2 4f2 4f2 4#c2 2#a1 4#a1 4f2 2#d2 8#c2 4#d2 2c2 8#a1 2c2 4#c2 4#c2 8c2 4#c2 4c2 4#a1 8#g1 1#d1 4#d1 4c2 4#a1 4#g1 4g1 4#g1 4f1 8g1",
+    "artist": "The Carpenters",
+    "title": "Top Of The World"
+  },
+  {
+    "tempo": 80,
+    "notation": "8b1 8b1 8#c2 4#d2 4#f2 8#f2 8#d2 8#f2 8#d2 8#g2 4#f2 2#d2 8#d2 8#f2 4#g2 4#a2 8#d2 4#f2 2#g2 4#a2 4#c2 8b2 4#a2 4#g2 8#a2 8b2 8#a2 8b2 4#a2 2#g2 8#g2 8#a2 4b2 4b2 8#g2 4b2 2#c2 4b2 4#c2 8#d2 8#d2 8#d2 2#d2 8#c2 8b2 8#a2 8b2 8#a2 2#g2 8#d2",
+    "artist": "The Carpenters",
+    "title": "Yesterday Once More"
+  },
+  {
+    "tempo": 62,
+    "notation": "4a1 4#a1 2g2 4#a1 2#d2 8g2 2f2 16d2 2b1 8f2 4g2 8f2 16g2 8f2 2#d2 4g1 2c2 16#d2 2#c2 8#a1 2g1 4#g1 4#a1 2c2 8#g1 4c2 4#d2 2d2 4g2 4#a2 4g2 8g2 2f2 8g2 2#d2 8#d2 2f2 8#d2 2#d2 2c2 8b1 4c2 8g2 8f2 8g2 2f2 8g2 4#a2 16g2 8f2",
+    "artist": "The Platters",
+    "title": "Only You"
+  },
+  {
+    "tempo": 100,
+    "notation": "8#d2 8f2 4#g2 32#f2 32f2 2#d2 4#a1 32c2 4#c2 32#d2 32#c2 2c2 4#a1 4c2 2#c2 8f1 4f1 8f2 8f2 8#d2 16#d2 8#c2 8#c2 8c2 16c2 8#a1 2c2 8f1 2f1 8#d2 8#d2 16#c2 8#c2 8c2 8c2 4#a1 16#a1 8#g1 32#g1 2#a1 16#a1 16c2 8#c2 2#a1 2#g1 16#g1 8#d1 32#d1 2f1",
+    "artist": "The Temptations",
+    "title": "You Are My Everything"
+  },
+  {
+    "tempo": 100,
+    "notation": "16g2 16g2 16a2 16a2 16e2 16e2 8g2 16g2 16g2 16a2 16a2 16e2 16e2 8g2 16g2 16g2 16a2 16a2 16c3 16c3 8b2 8b2 8a2 8g2 8f2 16f2 16f2 16g2 16g2 16d2 16d2 8f2 16f2 16f2 16g2 16g2 16d2 16d2 8f2 16f2 16f2 16g2 16g2 16a2 16b2 8c3 8a2 8g2 8e2 4c2",
+    "artist": "The Tweets",
+    "title": "Birdy Song"
+  },
+  {
+    "tempo": 100,
+    "notation": "1d2 4d2 4e2 2#f2 1g2 4a2 4a1 4d2 4#c2 8#f2 8#f2 8e2 4#f2 4e2 4#f2 4e2 8e2 4b2 4a2 8#f2 8#f2 8e2 4#f2 4e2 4d2 4d2 8e2 2e2 8#f2 8#f2 8e2 4#f2 4e2 4#f2 4e2 8e2 4b2 4a2 8#f2 8#f2 8e2 4#f2 4e2 4d2 4d2 8e2 2e2",
+    "artist": "Theme",
+    "title": "A-Team"
+  },
+  {
+    "tempo": 70,
+    "notation": "8#f1 16#f1 16#f1 16#f1 8b1 32#d2 8b1 32#g1 8e1 8#c2 32a1 8#a1 32#c2 8#a1 32#f1 8#d1 8b1 32#f1 8b1 32#d2 8b1 32#g1 8e1 8#c2 32b1 8#a1 32#f1 8#g1 32#a1 4b1 32#f1 8b1 32#d2 8b1 32#g1 8e1 8#c2 32a1 8#a1 32#c2 8#a1 32#f1 8#d1 8b1 32#f1 8b1 32#d2 8b1 32#g1 8e1",
+    "artist": "Theme",
+    "title": "Adams Family v1"
+  },
+  {
+    "tempo": 160,
+    "notation": "8c2 4f2 8a2 4f2 8c2 4b1 2g2 8f2 4e2 8g2 4e2 8e1 4a1 2f2 8c2 4f2 8a2 4f2 8c2 4b1 2g2 8f2 4e2 8c2 4d2 8e2 1f2 8c2 8d2 8e2 8f2 1- 8d2 8e2 8#f2 8g2 1- 8d2 8e2 8#f2 8g2 4- 8d2 8e2 8#f2 8g2 4- 4c2 8e2 1f2",
+    "artist": "Theme",
+    "title": "Adams Family v2"
+  },
+  {
+    "tempo": 100,
+    "notation": "4e1 16a1 16b1 16d2 4e2 16g2 16#f2 16d2 4e2 16g2 16#f2 16d2 4e2 8d2 16#f2 4b1 4a1 8g1 16a1 8#f1 16d1 4g1 16c2 16d2 16f2 4g2 16c2 16b2 16f2 4g2 16c2 16b2 16f2 4g2 8f2 16a2 4d2 4c2 8b1 16d2 8a1 16f1 4g1 16c2 16d2 16f2 4g2 16c2 16b2 16f2",
+    "artist": "Theme",
+    "title": "Airwolf"
+  },
+  {
+    "tempo": 100,
+    "notation": "4b1 8#c2 4#c2 4e2 8#c2 8#f2 4e2 4#c2 4e2 8g2 8e2 8a2 8g2 8e2 4e2 8e2 8e2 8b1 4d2 8e2 8b1 4d2 8e2 8b1 4d2 8e2 4d2 8e2 8e2 8d2 8e2 8g2 8a2 8g2 4b2 4b2 8d2 4b2 8d2 8e2 8e2 8e2 8d2 8b2 8a2 8g2 8d2 8e2 8b1 8d2",
+    "artist": "Theme",
+    "title": "Austin Powers"
+  },
+  {
+    "tempo": 100,
+    "notation": "4g2 8.#a2 16g2 16- 16g2 8c3 8g2 8f2 4g2 8.d3 16g2 16- 16g2 8#d3 8d3 8#a2 8g2 8d3 8g3 16g2 16f2 16- 16f2 8d2 8a2 2g2",
+    "artist": "Theme",
+    "title": "Axel F"
+  },
+  {
+    "tempo": 225,
+    "notation": "4f1 4- 4#g1 8- 4f1 8f1 4#a1 32- 4f1 4#d1 4f1 4- 4c2 8- 4f1 8f1 4#c2 32- 4c2 4#g1 4f1 4c2 4f2 8f1 4#d1 8#d1 32- 4c1 4g1 1f1",
+    "artist": "Theme",
+    "title": "Beverly Hills Cop"
+  },
+  {
+    "tempo": 125,
+    "notation": "16f1 8f1 16f1 8f1 8e1 16e1 8e1 16e1 8f1 8g1 16f1 8f1 16f1 8f1 8f1 16g1 8g1 16g1 8f1 8g1 1.a1 8- 16f1 8f1 16f1 8f1 8e1 16e1 8e1 16e1 8f1 8g1 16f1 8f1 16f1 8f1 8f1 16g1 8g1 16g1 8f1 8g1 1.a1",
+    "artist": "Theme",
+    "title": "Big Brother UK"
+  },
+  {
+    "tempo": 125,
+    "notation": "4a1 8a1 8#c2 8b1 8b1 8- 8e1 4a1 8#c2 4b1 4- 4a1 8a1 8#c2 8b1 8b1 4- 4a1 8#c2 4b1 4- 4#c2 8#c2 8a1 4b1 8- 8e1 8a1 4#c2 4b1 4- 4#c2 8a1 8a1 8b1 8b1 8- 8e1 8b1 8#c2 4b1 4a1",
+    "artist": "Theme",
+    "title": "Bob the Builder"
+  },
+  {
+    "tempo": 225,
+    "notation": "2.f1 8.g1 8#g1 1#d1 8- 2.#d1 8.f1 8g1 2.#d1 4- 2.#a1 8.c2 8#a1 2.#g1 8- 8#g1 1g1",
+    "artist": "Theme",
+    "title": "Buffy The Vampire Slayer"
+  },
+  {
+    "tempo": 160,
+    "notation": "4#d2 4#f2 4a2 8- 8b2 4#a2 4#f2 4#d2 8- 8b1 4#a1 4#d2 4#f2 4a2 2b1 8- 4#a1 4d2 4f2 8- 8#f2 4#g2 4b2 4#a2 8- 8#g2 4#f2 4f2 4#d2 4d2 2#d2 1-",
+    "artist": "Theme",
+    "title": "Crypt"
+  },
+  {
+    "tempo": 125,
+    "notation": "8e2 4a2 8e2 4e3 8a2 4#c3 8b2 8#c3 4a2 4e2 4a2 4#f3 4e3 8#c3 8d3 2e3 8- 8e2 4a2 4#f3 4e3 8#c3 8d3 4e3 8b2 8#c3 4a2 4e2 4a2 8#c3 8d3 4b2 8a2 2a2",
+    "artist": "Theme",
+    "title": "Dallas"
+  },
+  {
+    "tempo": 140,
+    "notation": "8#f3 8e3 2#f3 16e3 16#d3 16d3 16b2 4#a2 1b2 8#f2 8e2 2#f2 8#c2 8d2 8#a1 1b1 8#f2 8e2 2#f2 16e2 16#d2 16d2 16b1 4#a1 1b1 8#f2 8e2 2#f2 4#c2 2d2 2e1 1b1",
+    "artist": "Theme",
+    "title": "Dark"
+  },
+  {
+    "tempo": 100,
+    "notation": "4.c1 4c1 8c1 4.c1 4#d1 8d1 4d1 8c1 4c1 8c1 2c1",
+    "artist": "Theme",
+    "title": "Death"
+  },
+  {
+    "tempo": 200,
+    "notation": "8#c2 8d2 4e2 4#c2 4d2 4b1 4#c2 4d2 4b1 4- 16#c3 16- 16d3 16- 8e3 8- 8#c3 8- 8d3 8- 8b2 8- 8#c3 8- 8a2 8- 4b2 4- 4a1 4a1 4b1 4#c2 4a1 4#c2 4b1 4- 8a2 8- 8a2 8- 8b2 8- 8#c3 8- 8a2 8- 8#c3 8- 8b2",
+    "artist": "Theme",
+    "title": "Dualing Banjos"
+  },
+  {
+    "tempo": 70,
+    "notation": "8#c2 4#f2 8#c3 4b2 8#f2 8a2 8b2 8#g2 16e2 4#f2 8#c3 4e3 8#d3 8e3 8#f3 8#d3 16b2 2#c3",
+    "artist": "Theme",
+    "title": "Exodus"
+  },
+  {
+    "tempo": 125,
+    "notation": "2c3 8a2 8a2 8a2 8a2 4a2 8a2 4a2 8g2 4g2 2- 8g2 8g2 8g2 4g2 8f2 8g2 8a2 4a2 2c3 4- 8a2 8a2 8a2 4a28b2 8a2 4a2 8g2 4g22- 8g2 8g2 8g2 4g2 8f2 8g2 2f2 2-",
+    "artist": "Theme",
+    "title": "Fame"
+  },
+  {
+    "tempo": 125,
+    "notation": "8b2 8c3 8d3 8#c3 8d3 8#c3 8d3 8g3 4e3 8- 8d3 8c3 8b2 8c3 8b2 8c3 8b2 8c3 8#f3 4d3 8- 8c3 8b2 8a2 8g2 8#f2 8g2 8#f2 8g2 8d3 8c3 8b2 8c3 8b2 8a2 8g2 8#f2 8g2 8e2 8#f2 4d2 8c3 8d3 8b2 8c3 4a2",
+    "artist": "Theme",
+    "title": "Fawlty Towers"
+  },
+  {
+    "tempo": 200,
+    "notation": "4#g2 4#c2 8- 4#c3 8#a2 4#g2 4#c2 8- 4#g2 8#f2 8f2 8f2 8#f2 8#g2 4#c2 4#d2 2f2 2- 4#g2 4#c2 8- 4#c3 8#a2 4#g2 4#c2 8- 4#g2 8#f2 8f2 8f2 8#f2 8#g2 4#c2 4#d2 2#c2",
+    "artist": "Theme",
+    "title": "Flintstones"
+  },
+  {
+    "tempo": 160,
+    "notation": "16.f1 4#a1 16.c2 4#d2 16.d2 4c2 16.#a1 8.#a1 8.f1 16.#a1 8.c2 2.c2 16.f1 4#a1 16.c2 4#d2 16.d2 4.c2 16.#a1 8.#d2 8.d2 16.c2 4#a1 2.f2 16.#d2 4#d2 8.#d2 8.#d2 16.#d2 4#d2 8.#d2 16.#d2 4d2 2.d2 16.#a1 8c2 16.d2  16.#d2 8.#d2 4#d2 8.#d2 8.#d2 16.d2 4c2 8.#a1 4#a1 16.f1 16.#a1 8.d2 2.c2",
+    "artist": "Theme",
+    "title": "Friends"
+  },
+  {
+    "tempo": 225,
+    "notation": "4f1 4- 4- 4c1 4- 4- 4f1 4- 4f1 4- 4f1 4a1 4- 4c2 4- 4f1 4- 4f1 4- 4g1 4g1 4- 4a1 4- 4- 4- 4f1 4f1 4f1 4f1 4g1 4g1 4- 4f1 4- 4- 4- 4f2",
+    "artist": "Theme",
+    "title": "George of The Jungle"
+  },
+  {
+    "tempo": 160,
+    "notation": "4g2 8e2 8e2 4d2 4g2 8e2 4e2 8e2 8d2 4g2 4e2 4e2 8d2 4g2 8g2 8e2 4e2 8e2 8d2 4f2 4d2 4d2 8d2 8c2 4e2 4c2 4c2 8c2 4#a1 2c2",
+    "artist": "Theme",
+    "title": "Girl From Ipanima v1"
+  },
+  {
+    "tempo": 125,
+    "notation": "16f2 2#f2 8#d2 4#d2 4#c2 32f2 2#f2 4#d2 4#d2 2#c2 32f2 4#f2 8#d2 8#d2 32e2 16#d2 8#c2 32f2 2#f2 8#d2 4#d2 16e2 16#d2 2#c2 32e2 8#c2 8#c2 4b1 32d2 1#d2 4b1 8b1 8a1 1b1 4#f2 4#d2 8#d2 4#c2 2#f2 4#d2 4#d2 8#d2 2#c2 32f2 4#f2 8#d2 8#d2 16e2 16#d2 8#c2",
+    "artist": "Theme",
+    "title": "Girl From Ipanima v2"
+  },
+  {
+    "tempo": 63,
+    "notation": "32c2 32f2 32c2 32f2 4c2 8#g1 8#a1 4f1 8- 32c2 32f2 32c2 32f2 4c2 8#g1 8#a1 4#d2 8- 32c2 32- 32#d2 4f2 16#g2 32- 16g2 32- 32f2 32- 4#d2 8- 32c2 32f2 32c2 32f2 4c2 8#a1 4f1",
+    "artist": "Theme",
+    "title": "Good the Bad & the Ugly"
+  },
+  {
+    "tempo": 180,
+    "notation": "8d3 8g2 8g2 8d3 8g2 8g2 8d3 8g2 8#d3 8g2 8d3 8g2 8g2 8d3 8g2 8g2 8d3 8g2 8#c3 8g2 8#c3 8#f2 8#f2 8#d3 8#f2 8#f2 8#c3 8#f2 8c3 8#f2 8#c3 8#f2 8#f2 8#d3 8#f2 8#f2 8#c3 8#f2 8d3 8#f2",
+    "artist": "Theme",
+    "title": "Halloween"
+  },
+  {
+    "tempo": 80,
+    "notation": "8#c1 8#f1 8#a1 8#c2 16#d2 8f2 2#d2 8#d1 8#g1 8b1 8#d2 16f2 8#f2 2f2 8f1 8#a1 8d2 8f2 16#f2 8#g2 2#f2 16#d2 8#d2 2f2 16#d2 8#d2 2f2 16f2 16f2 8f2 8#f2 16g2 2#g2 8#f2 8#f2 16#g2 4#a2 8#g2 8#f2 16#g2 4#f2 8#d2 8#d2 16#d2 2f2 8#f2 8#f2 16#g2 4#a2 8#g2",
+    "artist": "Theme",
+    "title": "Happy Days"
+  },
+  {
+    "tempo": 125,
+    "notation": "8b1 8.e2 16g2 8#f2 4e2 8b2 4.a2 4.#f2 8.e2 16g2 8#f2 4d2 8f2 2b1 8- 8b1 8.e2 16g2 8#f2 4e2 8b2 4d3 8#c3 4c3 8#g2 8.c3 16b2 8#a2 4#f2 8g2 2e2 8- 8g2 4b2 8g2 4b2 8g2 4c3 8b2 4#a2 8#f2 8.g2 16b2 8#a2 4#a1",
+    "artist": "Theme",
+    "title": "Harry Potter - Movie Theme"
+  },
+  {
+    "tempo": 80,
+    "notation": "16#c2 16#c2 16e2 8#g2 4#f2 4#c2 16#c2 16#c2 16b1 8e2 2#c2 16#c2 16#c2 16e2 8#g2 4#f2 4#c2 16b2 16b2 16#g2 8e2 2#c2 16e2 16d2 16#c2 16b2 16a2 16#g2 16#f2 16#g2 16e2 4#f2 16#f2 16e2 16d2 16c2 16b2 16#g2 16#f2 16e2 16#f2 8#g2 16#f2 8e2 8#f2 4#c2 16b2 16b2 16#g2 8e2",
+    "artist": "Theme",
+    "title": "Hawaii 5 - 0"
+  },
+  {
+    "tempo": 225,
+    "notation": "4e2 8- 8f2 8g2 8- 1c3 8- 4d2 8- 8e2 1f2 4- 4g2 8- 8a2 8b2 8- 1f3 4- 4a2 8- 8b2 2c3 2d3 2e3 4e2 8- 8f2 8g2 8- 1c3 4- 4d3 8- 8e3 1f3",
+    "artist": "Theme",
+    "title": "Indiana Jones v1"
+  },
+  {
+    "tempo": 125,
+    "notation": "4e1 16f1 8g1 2c2 4d1 16e1 1f1 4g1 16a1 8b1 2f2 4a1 16b1 4c2 4d2 4e2 4e1 16f1 8g1 1c2 4d2 16e2 2f2 4g1 16g1 4e2 4d2 16g1 4e2 4d2 16g1 4f2 4e2 16d2 2c2",
+    "artist": "Theme",
+    "title": "Indiana Jones v2"
+  },
+  {
+    "tempo": 80,
+    "notation": "16#d1 32f1 32f1 16f1 8f1 16#d1 16#d1 16#d1 16#d1 32#f1 32#f1 16#f1 8#f1 16f1 16f1 16f1 16#d1 32f1 32f1 16f1 8f1 16#d1 16#d1 16#d1 16#d1 32#f1 32#f1 16#f1 8#f1 16f1 16e1 16#d1 16#d2 2d2 16#a1 16#g1 2#a1",
+    "artist": "Theme",
+    "title": "James Bond v1"
+  },
+  {
+    "tempo": 140,
+    "notation": "8c1 16d1 16d1 8d1 4d1 8c1 8c1 8c1 8c1 16#d1 16#d1 8#d1 4#d1 8d1 8d1 8d1 8c1 16d1 16d1 8d1 4d1 8c1 8c1 8c1 8c1 16#d1 16#d1 8#d1 4#d1 8d1 8#c1 8c1 8c2 2b2 8g2 8f2 2g2",
+    "artist": "Theme",
+    "title": "James Bond v2"
+  },
+  {
+    "tempo": 63,
+    "notation": "16e2 32f2 32e2 8b2 16e3 32f3 32e3 8b2 16e2 32f2 32e2 16b2 16e3 4d3 8- 4- 16e2 32f2 32e2 8b2 16e3 32f3 32e3 8b2 16e2 32f2 32e2 16b2 16e3 4f3 4-",
+    "artist": "Theme",
+    "title": "Knight Rider"
+  },
+  {
+    "tempo": 160,
+    "notation": "16f3 16f3 8e3 8d3 8c3 4a2 8- 8c3 16f3 16f3 8e3 8d3 8#d3 4e3 8- 8e3 8e3 8c3 8d3 8c3 16e3 16e3 8c3 8d3 8a2 8c3 8g2 8#a2 8a2 8f2",
+    "artist": "Theme",
+    "title": "Looney Tunes"
+  },
+  {
+    "tempo": 225,
+    "notation": "8d1 8a1 8#a1 8b1 8#c1 8a1 8#a1 8b1 2- 4d1 4#c1 4d1 4e1 4#f1 4a1 8g1 8d2 8#d2 8e2",
+    "artist": "Theme",
+    "title": "Married with Children"
+  },
+  {
+    "tempo": 80,
+    "notation": "8c2 8f2 8#g2 2g2 8f2 8c2 8f2 8#g2 4g2 4#d2 4#c2 8c2 4#c2 4c2 4#c2 4c2 2#a1 4c2 8#a1 4c2 4#a1 4c2 4#a1 2#g1 8c2 4#a1 8#g1 4#a1 4#g1 4#a1 4#g1 2g1 4#g1 2#g1 2#g1 2#a1 8#a1 8#d1 8g1 8#a1 8#d1 8g1 8#a1 8#d1 4a1 4a1 2a1 4f2 8#d2 4f2",
+    "artist": "Theme",
+    "title": "MASH"
+  },
+  {
+    "tempo": 100,
+    "notation": "16g2 8- 16g2 8- 16f2 16- 16#f2 16- 16g2 8- 16g2 8- 16#a2 16- 16c3 16- 16g2 8- 16g2 8- 16f2 16- 16#f2 16- 16g2 8- 16g2 8- 16#a2 16- 16c3 16- 16#a2 16g2 2d2 32- 16#a2 16g2 2#c2 32- 16#a2 16g2 2c2 16- 16#a1 16c2",
+    "artist": "Theme",
+    "title": "Mission Impossible"
+  },
+  {
+    "tempo": 140,
+    "notation": "8- 8c3 8a2 8- 8a2 8a2 8#g2 8a2 8f3 8- 8c3 8c3 8- 8a2 8#a2 8- 8#a2 8#a2 8- 8c3 2d3 8- 8#a2 8g2 8- 8g2 8g2 8#f2 8g2 8e3 8- 8d3 8d3 8- 8#a2 8a2 8- 8a2 8a2 8- 8#a2 2c3",
+    "artist": "Theme",
+    "title": "Monty Python v1"
+  },
+  {
+    "tempo": 160,
+    "notation": "4f3 8e3 4d3 8#c3 4c3 8b2 4#a2 8a2 8g2 8a2 8#a2 4a2 8g2 2c3 8-",
+    "artist": "Theme",
+    "title": "Monty Python v2"
+  },
+  {
+    "tempo": 160,
+    "notation": "4d2 8f2 8d2 8#g2 8a2 4d3 8#a2 8a2 2g2 8f2 8g2 4a2 8a1 8#d1 8a1 8b1 4#c2 8d2 4- 4c2 4c3 4c3 2c3 8#a2 8a2 8#a2 8g2 8a2 4f2 4- 4g2 4g2 2g2 8f2 8e2 8f2 8d2 8e2 2#c2 4-",
+    "artist": "Theme",
+    "title": "Munsters"
+  },
+  {
+    "tempo": 225,
+    "notation": "4c3 4c3 4a2 4b2 8a2 4b2 4g2 4- 4c3 4c3 4a2 8b2 8a2 8- 4g2 4- 4e2 4e2 4g2 4f2 8e2 4f2 8c3 8c2 8d2 4e2 8e2 8e2 8- 8e2 4g2",
+    "artist": "Theme",
+    "title": "Muppet Show"
+  },
+  {
+    "tempo": 225,
+    "notation": "4f1 4- 4c1 4- 4d1 4- 4e1 4- 4f1 4- 4c1 4- 4d1 4- 4e1 4- 4f1 4- 4c1 4- 4d1 4- 4e1 4- 8#f1 4- 4- 4g1 4c2 4e2 4g2 4e2 8g2 4- 4#g1 4#c2 4f2 4#g2 4f2 8#g2",
+    "artist": "Theme",
+    "title": "NBA"
+  },
+  {
+    "tempo": 160,
+    "notation": "4f2 8g2 4a2 8a2 8g2 4f2 2g2 4f2 4- 4f2 8g2 4a2 1a2 2g2 4f2 8g2 4a2 8a2 8g2 4f2 2g2 2f2 2f2 8g2 1g2",
+    "artist": "Theme",
+    "title": "Peanuts"
+  },
+  {
+    "tempo": 100,
+    "notation": "4e1 4a1 4e1 4g1 8f1 2f1 4d1 4g1 8d1 1e1 4e1 4a1 4e1 4g1 8f1 2f1 4d1 4g1 8d1 1e1 4e1 4a1 4c2 4e2 8d2 2d2 4d2 4g2 8d2 1e2 4e2 1a2 8g2 8f2 8e2 8d2 8c2 8b1 8a1 1#g1 4f1 4f1 8e1 1e1",
+    "artist": "Theme",
+    "title": "Phantom Of The Opera"
+  },
+  {
+    "tempo": 113,
+    "notation": "16f1 16f1 16f1 16f1 16f1 16f1 16f1 16f1 16a1 16a1 16a1 16a1 16#a1 16#a1 16#a1 16#a1 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16f1 16e2 16e2 16e2 16e2 16#c2 16#c2 16#c2 16#c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2 16c2",
+    "artist": "Theme",
+    "title": "Pulp Fiction"
+  },
+  {
+    "tempo": 160,
+    "notation": "8e2 8e2 8d2 8d2 2c2 8d2 4e2 2a1 8a1 4b1 4g1 4e2 8d2 4c2 8d2 2e2 4- 8e2 8e2 8d2 8d2 2c2 8d2 4f2 2a1 8a1 4b1 4g1 4e2 8d2 2c2",
+    "artist": "Theme",
+    "title": "Scooby Doo"
+  },
+  {
+    "tempo": 160,
+    "notation": "4c2 4e2 4#f2 8a2 4.g2 4e2 4c2 8a1 8#f1 8#f1 8#f1 2g1 4- 8#f1 8#f1 8#f1 8g1 4#a1 8c2 8c2 8c2 4c2",
+    "artist": "Theme",
+    "title": "Simpsons v1"
+  },
+  {
+    "tempo": 160,
+    "notation": "8c2 8a1 4- 8c2 8a2 4- 8c2 8a1 8c2 8a1 8c2 8a2 4- 8- 8c2 8d2 8e2 8- 8e2 8f2 8g2 4- 8d2 8c2 4d2 8f2 4#a2 4a2 2c3",
+    "artist": "Theme",
+    "title": "Simpsons v2"
+  },
+  {
+    "tempo": 63,
+    "notation": "8f1 16#a1 4#d2 8d2 16#a1 16g1 16c2 2f2",
+    "artist": "Theme",
+    "title": "StarTrek"
+  },
+  {
+    "tempo": 100,
+    "notation": "8#c1 8#c1 16#c1 2#f1 2#c2 8b1 16#a1 8#g1 2#f2 4#c2 8b1 16#a1 8#g1 2#f2 4#c2 8b1 16#a1 8b1 2#g1 8#c1 8#c1 16#c1 2#f1 2#c2 8b1 16#a1 8#g1 2#f2 4#c2 8b1 16#a1 8#g1 2#f2 4#c2 8b1 16#a1 8b1 2#g1 4#c1 16#c1 2#d1 8#c2 8b1 8#a1 8#g1 8#f1 16#f1 8#g1 16#a1 4#g1",
+    "artist": "Theme",
+    "title": "Starwars"
+  },
+  {
+    "tempo": 180,
+    "notation": "8g1 8g1 8g1 4c2 8c2 2g2 8- 8g2 8.a2 16g2 8f2 1g2 8- 8g1 8g1 8g1 4c2 8c2 2g2 8- 8g2 8.a2 16g2 8f2 8a2 2.g2 4- 8c2 8c2 8c2 2.b2 4.g2 8c2 8c2 8c2 2.b2 4.g2 8c2 8c2 8c2 8b2 8a2 8b2 2c3 8c2 8c2 8c2 8c2 8c2 2c2",
+    "artist": "Theme",
+    "title": "Superman"
+  },
+  {
+    "tempo": 125,
+    "notation": "16a1 8c2 4a1 4- 16a1 8e2 2d2 4- 8- 4c2 8c2 16a1 8c2 4e2 8d2 16a1 4c2 8d2 16a1 8c2 4a1 4- 16a1 8e2 2d2 4- 8- 4e2 8e2 16#d2 8e2 4f2 4c2 4b2 4a2 2f2 4c2 8g2 1f2",
+    "artist": "Theme",
+    "title": "The Sweeny"
+  },
+  {
+    "tempo": 125,
+    "notation": "8#g1 16f1 16#g1 4#a1 8- 16#d1 16f1 8#g1 8#a1 8#d2 16f2 16c2 8#d2 8f2 2#a1 8#g1 16f1 16#g1 4#a1 8- 16#d1 16f1 8#g1 8#a1 8#d2 16f2 16c2 8#d2 8f2 2g2 8g2 16a2 16e2 4g2 8- 16e2 16d2 8c2 8b1 8a1 16b1 8c2 8e2 2d2",
+    "artist": "Theme",
+    "title": "Thunderbirds"
+  },
+  {
+    "tempo": 80,
+    "notation": "16#c1 16#f1 16#a1 16#c2 4#a1 8#c2 16#a1 8b1 16#c2 8b1 8#a1 8#g1 2#c2 8d2 8#d2 16d2 8#d2 8b1 8b1 16b1 8d2 8d2 8b1 8#a1 16b1 8#c2 8#c2 16b1 4#c2 2#a1 8#f1 16#g1 8#a1 16a1 8#a1 4#f1 8#f1 16#g1 8#a1 16a1 8#a1 4#f1 16#f1 8#g1 8#a1 8b1 8#c2 8b1 8#a1 2#g1",
+    "artist": "Theme",
+    "title": "Woody Woodpecker"
+  },
+  {
+    "tempo": 80,
+    "notation": "4.f1 16g1 8g1 4#g1 8- 4.#d1 16#d1 8#a1 4#a1 8- 4.f1 16g1 8g1 4#g1 8- 4.#d1 16#d1 8#a1 8#a1 16#a1 8#g1 32- 4.f1 16g1 8g1 4#g1 8- 4.#d1 16#d1 8#a1 4#a1 8- 4.f1 16g1 8g1 4#g1 8- 2#d1",
+    "artist": "Theme",
+    "title": "Wrestling The Rock"
+  },
+  {
+    "tempo": 125,
+    "notation": "4e1 4b1 4a1 4b1 4d2 2b1 1- 4e1 4b1 4a1 4b1 4e2 2b1 1- 4g2 4#f2 4e2 4d2 4e2 2b1 1- 4g2 4#f2 4e2 4d2 4#f2 2b1 1- 4e1 4b1 4a1 4b1 4d2 2b1 1- 4e1 4b1 4a1 4b1 4e2 2b1 1- 4e2 2b1",
+    "artist": "Theme",
+    "title": "X-Files"
+  },
+  {
+    "tempo": 200,
+    "notation": "2c2 2c2 2b1 2b1 4a1 2a1 4a1 4a1 4g1 2g1 4f1 2f1 4d1 4e1 4f1 2.g1 4a1 4.b1 8a1 8g1 4.f1 1e1 4- 4c1 4d1 4e1 2g1 4f1 2f1 4f1 4g1 4a1 2d2 4c2 2c2 4a1 4b1 4c2 2.e2 4d2 4c2 4b1 4a1 4#g1 1a1",
+    "artist": "Mary Hopkin",
+    "title": "Those Were the Days"
+  },
+  {
+    "tempo": 125,
+    "notation": "4g2 8a2 4b2 4a2 8b2 4c3 8b2 4a2 4.g2 8b2 4d2 4d2 8d2 1d2 4- 4g2 8a2 4b2 4a2 8b2 4c3 8b2 4a2 4.g2 8b2 4d2 4d2 8d2 1d2 4-",
+    "artist": "Tight Fit",
+    "title": "Lion Sleeps Tonight"
+  },
+  {
+    "tempo": 180,
+    "notation": "8#g1 8#a1 8b1 2e2 16- 8#g1 8#g1 8b1 2#d2 16- 8#d1 8g1 8#a1 2#c2 16- 8#g1 8#a1 8b1 2#d2 16- 8#g1 8#a1 8b1 2e2 16- 8#g1 8#g1 8b1 2#d2 16- 8#d1 8g1 8#a1 4.#c2 16- 8#f2 8e2 8#d2 8#c2 2#d2",
+    "artist": "TLC",
+    "title": "No Scrubs"
+  },
+  {
+    "tempo": 125,
+    "notation": "8c2 8- 4a1 8c2 8- 4a1 8- 4d2 8c2 4e2 16c2 16d2 4e2 4c2 8c2 8c2 8c2 8c2 8c2 8c2 8a1 8c2 8a1 8a1 8g1 4a1 8c2 8- 4a1 8c2 8- 4a1 8- 4d2 8c2 4e2 4c2 8- 4c2 8a1 8c2 8a1 8g1 16- 8#g1 16- 4a1",
+    "artist": "Tom Jones",
+    "title": "Sex Bomb"
+  },
+  {
+    "tempo": 70,
+    "notation": "16#d1 8#c2 8#c2 16c2 16c2 8#d2 8#d2 16c2 2#a1 8#c2 8#c2 16c2 16c2 8#d2 8#d2 16c2 2#a1 8c2 16c2 16#g1 8#c2 8#c2 8#d2 16#d2 16#a1 4c2 8#g1 8#g1 8#c2 16#c2 16c2 8#a1 16c2 2#a1 8c2 16c2 16#g1 8#c2 8#c2 8#d2 16#d2 16#a1 4c2 16f1 16#g1 16#g1 16#g1 16f1 8#c2 8c2",
+    "artist": "Toybox",
+    "title": "Tarzan And Jane"
+  },
+  {
+    "tempo": 100,
+    "notation": "4g1 4.c2 8c2 4c2 4e2 4.d2 8c2 4d2 8e2 8d2 4.c2 8c2 4e2 4g2 2.a2 4a2 4.g2 8e2 4e2 4c2 4.d2 8c2 4d2 8e2 8d2 4.c2 8a1 4a1 4g1 2c2",
+    "artist": "Traditional",
+    "title": "Auld Lang Syne"
+  },
+  {
+    "tempo": 90,
+    "notation": "4a1 4a1 4b1 2#g1 8a1 4b1 4#c2 4#c2 4d2 2#c2 8b1 4a1 4b1 4a1 4#g1 2a1 8b1 8#c2 8d2 4e2 4e2 4e2 2e2 8d2 4#c2 4d2 4d2 4d2 2d2 8#c2 4b1 4#c2 8d2 8#c2 8b1 8a1 2#c2 8d2 4e2 8#f2 8d2 4#c2 4b1 4a1",
+    "artist": "Traditional",
+    "title": "God Bless Our Queen"
+  },
+  {
+    "tempo": 112,
+    "notation": "4g2 4g2 4a2 4.#f2 8g2 4a2 4b2 4b2 4c3 4.b2 8a2 4g2 4a2 4g2 4#f2 2g2",
+    "artist": "Traditional",
+    "title": "God Save The Queen"
+  },
+  {
+    "tempo": 70,
+    "notation": "8#a1 4#c2 8#d2 4f2 16#f2 8f2 4#d2 8c2 4#g1 16#a1 8c2 4#c2 8#a1 4#a1 16#g1 8#a1 4c2 8#g1 4f1 8#a1 4#c2 8#d2 4f2 16g2 8f2 4#d2 8c2 4#g1 16#a1 8c2 4#c2 16c2 8#a1 4a1 16g1 8a1 4#a1",
+    "artist": "Traditional",
+    "title": "Greenslade"
+  },
+  {
+    "tempo": 140,
+    "notation": "4g2 2#a2 4c3 4.d3 8#d3 4d3 2c3 4a2 4.f2 8g2 4a2 2#a2 4g2 4.g2 8f2 4g2 2a2 4f2 2d2 4g2 2#a2 4c3 4.d3 8e3 4d3 2c3 4a2 4.f2 8g2 4a2 4.#a2 8a2 4g2 4.#f2 8e2 4#f2 2g2 2.g2",
+    "artist": "Traditional",
+    "title": "Greensleaves"
+  },
+  {
+    "tempo": 225,
+    "notation": "4c1 4c1 4c1 8f1 8a1 4- 4c1 4c1 4c1 8f1 8a1 4- 4f1 4f1 4e1 4e1 4d1 4d1 8c1 4- 4- 4c1 4c1 4c1 8e1 8g1 4- 4c1 4c1 4c1 8e1 8g1 4- 4c2 4d2 4c2 4#a1 4a1 4g1 8f1",
+    "artist": "Traditional",
+    "title": "La Cucaracha"
+  },
+  {
+    "tempo": 125,
+    "notation": "4d2 8g1 8a1 8b1 8c2 4d2 4g1 4g1 4e2 8c2 8d2 8e2 8f2 4g2 4g1 4g1 4c2 8d2 8c2 8b1 8a1 4b1 8c2 8b1 8a1 8g1 4#f1 8g1 8a1 8b1 8g1 4b1 4a1",
+    "artist": "Traditional",
+    "title": "Minuet"
+  },
+  {
+    "tempo": 63,
+    "notation": "8c2 8e2 8d2 8c2 8g2 8f2 8e2 8c3 8c3 16a3 16b2 4c2 8a2 8g2 8e2 8c2 8c2 8b1 8c2 8e2 8d2 8d2 4d2 16e2 16f2 8g2 8g2 16e2 16f2 8g2 8g2 16a2 16b2 8c3 8c3 16a2 16b2 4c3 8a2 8g2 8e2 8c2 16d2 4e2 4d2 2c2",
+    "artist": "Traditional",
+    "title": "Wales National Anthem"
+  },
+  {
+    "tempo": 225,
+    "notation": "4c2 4f2 4c2 4g2 4c2 4#d2 4f2 4c2 4#g2 4c2 4#a2 4c2 4g2 4#g2 4c2 4g2 4c2 4f2 4c2 4g2 4c2 4#d2 4f2 4c2 4#g2 4c2 4#a2 4c2 4g2 4#g2 4c2 4g2 4c2 4f2 4c2 4g2 4c2 4#d2 4f2 4c2 4#g2 4c2 4#a2 4c2 4g2 4#g2 4c2 4g2 4c2 4f2 4c2 4g2 4c2 4#d2 4f2 4c2 4#g2 4c2 4#a2 4c2 4g2 4#g2 4c2 4g2",
+    "artist": "Mike Oldfield",
+    "title": "Tubular Bells"
+  },
+  {
+    "tempo": 180,
+    "notation": "4#d2 4#d2 8g2 16#d2 8#a2 16g2 4#d2 4#d2 8g2 16#d2 8#a2 16g2 4f2 8c2 16b1 4c2 8f2 16#d2 8d2 16#d2 8c2 16d2 8#a1 16c2 8d2 16#a1 4#d2 4#d2 8g2 16#d2 8#a2 16g2 4#d2 4#d2 8g2 16#d2 8#a2 16g2 4f2 4f2 4f2 8g2 16f2 4#d2 4g2 2#d2",
+    "artist": "Unknown",
+    "title": "Black Bear"
+  },
+  {
+    "tempo": 112,
+    "notation": "4b3 4g3 16#f3 16g3 16#f3 8d3 8e3 4- 16e3 16#f3 16g3 8#f3 8g3 8a3 4b3 4g3 16#f3 16g3 16#f3 8d3 8e3 4- 16c3 16b2 16a2 16b2",
+    "artist": "The September When",
+    "title": "Bullet Me"
+  },
+  {
+    "tempo": 100,
+    "notation": "8e2 16a1 16b1 16#c2 16d2 8e2 8a1 8a1 8#f2 16d2 16e2 16#f2 16#g2 8a2 8a1 8a1 8d2 16e2 16d2 16#c2 16b1 8#c2 16d2 16#c2 16b1 16a1 8#g1 16a1 16b1 16#c2 16a1 32#c2 32d2 32#c2 32d2 32#c2 4b1 8e2 16a1 16b1 16#c2 16d2 8e2 8a1 8a1 8#f2 16d2 16e2 16#f2 16#g2",
+    "artist": "Unknown",
+    "title": "Concerto Lover"
+  },
+  {
+    "tempo": 125,
+    "notation": "16c2 16#a1 4c2 2f1 16#c2 16c2 8#c2 8c2 2#a1 16#c2 16c2 4#c2 2f1 16#a1 16#g1 8#a1 8#g1 8g1 8#a1 2#g1 16g1 16#g1 2#a1 16#g1 16#a1 8c2 8#a1 8#g1 8g1 4f1 4#c2 1c2 16c2 16#c2 16c2 16#a1 1c2",
+    "artist": "Europe",
+    "title": "The Final Countdown 2"
+  },
+  {
+    "tempo": 180,
+    "notation": "2f1 4#f1 4#g1 4.#c1 4.c1 4#c1 4f3 4#f3 4f3 4#d3 4#c3 2#a1 1.#g1 2c2 4#c2 2f3 2#d3 2#c3 2#g2 2f1 4#f1 4#g1 4.#c1 4.c1 4#c1 4f3 4#f3 4f3 4#d3 4#c3 2#a1 1.#g1 2c2 1.#c2",
+    "artist": "Eric Gadd",
+    "title": "Do You Believe in Me"
+  },
+  {
+    "tempo": 125,
+    "notation": "16f2 16e2 16f2 16e2 16f2 16e2 8d2 16e2 16d2 16e2 16d2 16e2 16d2 16c2 16d2 4d2",
+    "artist": "Unknown",
+    "title": "Don't Care"
+  },
+  {
+    "tempo": 63,
+    "notation": "16#f2 32e2 4e2 16d2 16#f2 32d2 4d2 8b1 4a1 16#f2 32e2 4e2 16d2 2b1 16#f2 32e2 4e2 16d2 16#f2 32d2 4d2 8b1 4a1 16#f2 32e2 4e2 16d2 2b1 16b1 16#f2 32d2 16e2 16d2 16b1 4a1 16b1 16#f2 32d2 16e2 16d2 4#f2 16b1 16#f2 16d2 16e2 32d2 16b1 16a1 4b1",
+    "artist": "Unknown",
+    "title": "I Believe In Miracles"
+  },
+  {
+    "tempo": 100,
+    "notation": "8d2 8g2 16g2 8g2 8d2 4g2 8- 8a2 8b2 16b2 8b2 8a2 4b2 8- 8b2 4a2 4g2 4g2 4#f2 2g2",
+    "artist": "Unknown",
+    "title": "Ickley"
+  },
+  {
+    "tempo": 70,
+    "notation": "8#f1 16#g1 8a1 16b1 16b1 16a1 16#g1 4a1 16#f1 16a1 16#g1 16a1 16b1 16#c2 16b1 16a1 16#g1 16a1 16#g1 16e1 8#f1 16#f1 16a1 16#f1 8#c2 8#c2 16#c2 8a1 8#c2 16b1 4a1 16#f1 16a1 16#f1 8a1 8#g1 16a1 8b1 8a1 16b1 16#c2 8a1 16#f1 16a1 16#f1 8#c2 8#c2 16#c2 8a1 8e2",
+    "artist": "Unknown",
+    "title": "If You Were Here"
+  },
+  {
+    "tempo": 112,
+    "notation": "4a1 4a1 4a1 4f1 16c2 4a1 4f1 16c2 2a1 4e2 4e2 4e2 4f2 16c2 4#g1 4f1 16c2 2a1 4a2 4a1 16a1 4a2 4#g2 16g2 16#f2 16f2 4#f2 8#a1 4#d2 4d2 16#c2 16c2 16b1 4c2 8f1 4#g1 4f1 16#g1 4c2 4a1 16c2 2e2 4a2 4a1 16a1 4a2 4#g2 16g2 16#f2 16f2",
+    "artist": "John Williams",
+    "title": "Imperial March"
+  },
+  {
+    "tempo": 100,
+    "notation": "4f2 8d2 2#a1 4g2 8#d2 2#a1 4#g2 8f2 8#g2 4g2 8f2 8#d2 4f2 8d2 2#a1",
+    "artist": "Tim Rice",
+    "title": "Jesus Christ Superstar"
+  },
+  {
+    "tempo": 80,
+    "notation": "16#c2 16d2 8e2 8a2 8.a2 16e2 4e2 2- 16#c2 16d2 8e2 8#c2 8.#c2 16#f2 4#f2 2- 16b2 16a2 16#g2 16a2 8b2 2e2 2- 16b2 16a2 16#g2 16a2 8b2 4.a2",
+    "artist": "David Pomeranz",
+    "title": "King and Queen of Hearts"
+  },
+  {
+    "tempo": 180,
+    "notation": "1e1 4f1 1g1 4f1 1e1 4- 4- 1f1 4g1 1a1 4g1 1f1 4- 4- 1g1 4a1 1b1 4a1 1g1 4- 1b1 2c2",
+    "artist": "Unknown",
+    "title": "Kristers Nummerguide Krister"
+  },
+  {
+    "tempo": 71,
+    "notation": "8f1 16f1 8#f1 16#f1 8g1 16g1 8#g1 16#a1 8f1 8#g1 8#a1 16f1 8#g1 16#a1 8#g1 4#c2 16a1 8#a1 16#c2 8a1 8#a1 8#c2 16a1 8#a1 16#c2 8#d2 8e2 32#d2 32d2 8#c2 8f2 8f2 8f2 8f2 8f2 16e2 8#d2 4d2 8#a1 8e2 16f2 8e2 16f2 8#c2 8#d2 16#c2",
+    "artist": "Theme",
+    "title": "Leisure Suite Larry"
+  },
+  {
+    "tempo": 160,
+    "notation": "8d1 8f1 16d1 8g1 16f1 8d1 8f1 16d1 8g1 16f1 8d1 4-",
+    "artist": "Unknown",
+    "title": "Lazy"
+  },
+  {
+    "tempo": 63,
+    "notation": "2- 8b2 8#c3 8b2 8#f2 4a2 8a2 8a2 4a2 4a2 4a2 8b2 8#c3 8b2 8#f2 4a2 8a2 8a2 4a2 4a2 8b2 8#c3 8b2 8#f2 4a2 8a2 8a2 4a2 4a2 8b2 8#c3 8b2 8#f2 4a2 4a2 8a2 4a2 8#g2 2#g2",
+    "artist": "Unknown",
+    "title": "Loosing"
+  },
+  {
+    "tempo": 225,
+    "notation": "8e1 8f1 4g1 4- 8g1 2- 4- 4g1 4e1 4a1 8g1 8c1 2- 4- 4e1 4e1 8d1 4c1 8d1 8e1 2- 4- 4c1 4e1 4g1 4a1 4g1 8c1 2- 4e1 4e1 8d1 4c1 8d1 8c1 8c1",
+    "artist": "Theme",
+    "title": "Magnum"
+  },
+  {
+    "tempo": 225,
+    "notation": "8e1 8g1 4- 8a1 8g1 8f1 8c2 2- 8e1 8g1 4- 8a1 8g1 8f1 8d1 2- 8c1 8d1 8e1 8g1 4- 8a1 8g1 8e1 8c1 8c2 2- 8c2 8c2 8a1 8g1 8a1 8c1 8d1 8c1",
+    "artist": "Theme",
+    "title": "Marlboro (Magnificent Seven Theme)"
+  },
+  {
+    "tempo": 125,
+    "notation": "2#g1 8#d1 2#g1 8#d1 8#g1 8#d1 8#g1 8c2 2#d2 2#c2 8#a1 2#c2 8#a1 8#c2 8#a1 8g1 8#a1 2#d1 4#g1 2#g1 8c2 8#a1 8#g1 32#a1 32#g1 32#a1 32#g1 8g1 2g1 8#a1 8#c2 8g1 8#a1 8#g1 2#g1 8c2 8#a1 8#g1 32#a1 32#g1 32#a1 32#g1 8g1 2g1 8#a1 8#c2 8g1 8#g1 8#g1 16#g1",
+    "artist": "Wolfgang Amadeus Mozart",
+    "title": "Eine Kleine Nachtmusik"
+  },
+  {
+    "tempo": 80,
+    "notation": "16e1 8g1 8a1 8b1 4b1 16b1 16b1 8b1 8a1 8g1 4e1 16e1 8g1 8e1 8b1 8a1 4a1 16a1 16a1 8a1 8g1 8a1 4b1 16e2 16e2 8e2 8e2 8d2 4e2 16e2 16d2 8e2 8d2 8a1 4b1 16b1 16b1 8b1 8c2 8b1 4b1 8b1 8#d2 8e2 2#f2 4g2 16e2 8e2 2g2 4e2",
+    "artist": "Unknown",
+    "title": "Open Up"
+  },
+  {
+    "tempo": 150,
+    "notation": "8a2 8c3 8a2 4a2 8- 8a2 8c3 16- 16e3 8d3 8c3 4a2 8- 8c3 8d3 16- 16g2 8#f2 8g2 8d3 8- 8d3 8- 8d3 8- 4#c3 8e3 8- 4d3 8-",
+    "artist": "Giorgos Mouzakis",
+    "title": "Hymn of Panathinaikos"
+  },
+  {
+    "tempo": 225,
+    "notation": "4d3 4g3 4g2 4g3 8d3 8e3 8d3 8b2 4g2 4d2 8g2 8a2 8b2 8c3 4d3 4g3 1d3 4d3 4g3 4g2 4g3 8d3 8e3 8b2 4g2 4d2 8f2 8g2 8a2 8b2 4c3 4f3 1c3",
+    "artist": "Unknown",
+    "title": "Piccolo"
+  },
+  {
+    "tempo": 160,
+    "notation": "16e2 16- 16e2 16- 16g2 16- 16g2 16- 16b1 16#c2 16d2 16- 16g2 16- 16g2 16- 16e2 16- 16e2 16- 16g2 16- 16g2 16- 16b2 16g2 16b2 16e3 8#d3 8-",
+    "artist": "Unknown",
+    "title": "Pilipom"
+  },
+  {
+    "tempo": 112,
+    "notation": "8a2 8e3 16a2 8e3 16a2 8e3 16a2 8e3 16a2 8e3 8f2 8c3 16f2 8c3 16f2 8d3 16g2 8d3 16g2 8d3 2-",
+    "artist": "Stereo Nova",
+    "title": "Proasteia"
+  },
+  {
+    "tempo": 80,
+    "notation": "2#f2 8a1 8g2 4#f2 16e2 16d2 2#f2 8a1 8g2 4#f2 16e2 16d2 2#f2 2#c2 16b2 2#f2 8b1 8#c2 8d2 8#f2 8e2 16e2 8#d2 2e2 8e2 8b2 8a2 16a2 16#g2 2a2 8d2 8a2 8g2 16g2 16#f2 2g2 16#f2 2e2 2#f2 8a1 8g2 4#f2 16e2 16d2 2#f2 8a1 8g2 4#f2 16e2 16d2",
+    "artist": "Unknown",
+    "title": "Reality"
+  },
+  {
+    "tempo": 70,
+    "notation": "16#g1 16g1 16#g1 16g1 8#g1 8g1 8#a1 32#g1 32c2 32#d2 32#g2 4c2 16#c2 16c2 16#c2 16c2 16#a2 16#g2 16#d2 16c2 8#g1 32#g2 2g2 16f2 16f1 16f1 32f1 32g1 8f1 8#d1 16f2 16f1 16f1 32f1 32g1 8f1 8#d1 16#g2 16#g1 16#g1 16#g1 32#g1 16g1 16#a1 16#g1 32#g1 16g1 16f1 16#d1 8#c2",
+    "artist": "Unknown",
+    "title": "Reedpipe"
+  },
+  {
+    "tempo": 160,
+    "notation": "8g1 8f1 8g1 8f1 4e1 4c1 4- 8e1 8f1 8g1 8f1 8g1 8f1 8e1 8f1 8g1 8a1 8#a1 8a1 8#a1 8a1 4g1 4- 4#g1 4g1 4#f1 4f1 8#d1 8d1 8c1 8d1 4#d1 4- 8#d1 8d1 8c1 8d1 4#d1 4c1 4g1 4-",
+    "artist": "Jerry Bock",
+    "title": "If I Were a Rich Man"
+  },
+  {
+    "tempo": 125,
+    "notation": "8c1 8e1 8f1 2g1 8c1 8e1 8f1 2g1 8c1 8e1 8f1 4g1 4e1 4c1 4e1 2d1 8- 8e1 8d1 4c1 8c1 4e1 4g1 8g1 2f1 8a1 8a1 4g1 4e1 4c1 4d1 2c1",
+    "artist": "Traditional",
+    "title": "When the Saints Go Marching In"
+  },
+  {
+    "tempo": 125,
+    "notation": "4g1 8a1 8c2 8- 8a1 4c2 4- 8a1 8g1 8e1 8c1 4- 4g1 8a1 8c2 4- 4b1 4- 8a1 8g1 8e1 8#c1 2- 4- 8a1 8c2 2- 4- 8a1 8g1 2- 8a1 8g1 8e1 4c1",
+    "artist": "Theme",
+    "title": "Soap"
+  },
+  {
+    "tempo": 125,
+    "notation": "4f2 4e2 4f2 4g2 4f2 4c2 2f2 8#d2 8#d2 4#d2 4d2 4d2 8c2 1c2 4f2 4e2 4f2 4g2 4f2 4c2 2f2 8#d2 8#d2 4#d2 8d2 8d2 8d2 4c2 1c2 8c2 8c2 4c2 4d2 1#d2 8d2 8#d2 8g2 4f2 2f2 4g2 4a2 4g2 4f2 4g2 2f2 2d1 4f2 8e2 2d2 4d2",
+    "artist": "Stars On 54",
+    "title": "If You Could Read My Mind"
+  },
+  {
+    "tempo": 100,
+    "notation": "16f2 16g2 8a2 8c3 8c3 16d3 8c3 8a2 8f2 16g2 8a2 8a2 8g2 8f2 4g2 8- 16f2 16g2 8a2 8c3 8c3 16d3 8c3 8a2 8f2 16g2 8a2 8a2 8g2 8g2 4f2",
+    "artist": "Stephen Foster",
+    "title": "Oh! Susanna"
+  },
+  {
+    "tempo": 144,
+    "notation": "4d1 4d2 4b1 4a1 4g1 2b1 4b1 4d2 4e2 4d2 4e2 2b1 4b1 4d2 2g2 4e2 4d2 4e2 4d2 4g1 4d2 4b1",
+    "artist": "Daniel Chan",
+    "title": "Wo Bi Shui Dou Qing Chu"
+  },
+  {
+    "tempo": 70,
+    "notation": "8#a1 16g1 16f1 8#a1 16g1 16f1 16d2 16#d2 16d2 16#d2 16f2 16d2 8#a1 8#a1 16g1 16f1 8#a1 16g1 4f1 8d2 8d2 8c2 4#a1 16f1 16f1 16f1 16c2 16c2 4#a1 16g1 16g1 16g1 16#a1 16c2 8d2 8#a1 16#d1 16#d1 16#d1 16#d1 16#d1 8d1 32#a1 8d2 8d2 8c2 4#a1 16f1 16f1 16f1",
+    "artist": "Venga Boys",
+    "title": "Boom Boom Boom"
+  },
+  {
+    "tempo": 112,
+    "notation": "2f1 8a1 8#a1 8c2 8f1 2#a1 16a2 16f2 16a2 16f2 16a2 16f2 16a2 16f2 2f1 8a1 8#a1 8c2 8f1 2#a1 16a2 16f2 16a2 16f2 16a2 16f2 16a2 16f2 4f1 8- 8f1 8f1 8f1 8g1 16g1 8g1 16- 4f1",
+    "artist": "Venga Boys",
+    "title": "Going to Ibiza"
+  },
+  {
+    "tempo": 180,
+    "notation": "4- 4e1 4g1 4e1 4f1 4d1 2f1 4#a1 4f1 2#a1 4a1 4f1 2a1 4- 4e1 4g1 4e1 4f1 4d1 2f1 4#a1 4f1 2#a1 4a1 4f1 2a1",
+    "artist": "Verve",
+    "title": "Bittersweet Symphony v1"
+  },
+  {
+    "tempo": 225,
+    "notation": "8#g1 8b1 8#g1 4a1 4- 4#f1 4- 8a1 2- 4d2 4- 4a1 4- 8d2 2- 4#c2 4- 4a1 4- 8#c2",
+    "artist": "Verve",
+    "title": "Bittersweet Symphony v2"
+  },
+  {
+    "tempo": 80,
+    "notation": "16#f2 2#d2 16#d2 16#c2 16b1 16#c2 16#d2 8#f2 16#d2 8#f2 16#g2 2#d2 16#d2 16#c2 16b1 16#c2 16#d2 8#f2 16#d2 8#f2 16#g2 2e2 16e2 16#d2 16#c2 16#d2 16e2 8#g2 16b2 8#g2 4#a2 4#g2 4#f2 4e2 8#d2 8#c2",
+    "artist": "Village People",
+    "title": "Y.M.C.A. v1"
+  },
+  {
+    "tempo": 160,
+    "notation": "8#c2 8#a1 2- 8#a1 8#g1 8#f1 8#g1 8#a1 4#c2 8#a1 4#c2 8#d2 8#a1 2- 8#a1 8#g1 8#f1 8#g1 8#a1 4#c2 8#a1 4#c2 8#d2 8b1 2- 8b1 8#a1 8#g1 8#a1 8b1 4#d2 8#f2 4#d2 4.f2 4.#d2 4.#c2 4.b1 4#a1 4#g1",
+    "artist": "Village People",
+    "title": "Y.M.C.A. v2"
+  },
+  {
+    "tempo": 70,
+    "notation": "16d2 8c2 16- 8b1 8a1 8g1 4e1 8- 8d2 8c2 8b1 16a1 8g1 16- 4a1 8- 8d2 8c2 8b1 16a1 8g1 16- 16b1 2g1",
+    "artist": "Westlife",
+    "title": "Flying Without Wings"
+  },
+  {
+    "tempo": 80,
+    "notation": "8#g1 4.e1 8- 16#g1 16#f1 8- 8e1 8#f1 4.#g1 8- 8#g1 8b1 8#g1 8#f1 4e1 16e1 16e1 16e1 16#c1 8e1 16e1 16#c1 8e1 2b2 4- 8#g1 4.e1 4- 8#f1 16e1 8#f1 2#g1 8#g1 8b1 8#g1 8#f1 4.e1 16#c1 8e1 8#f1 8#g1 8#f1 4.e1",
+    "artist": "Westlife",
+    "title": "Fool Again"
+  },
+  {
+    "tempo": 90,
+    "notation": "8g1 8c2 16c2 4c2 16- 8g1 8d2 16d2 4d2 16- 8g1 8b1 8b1 8b1 8c2 4c2 8- 8g1 8a1 16a1 4a1 16- 8a1 8a1 8a1 8c2 8a1 8a1 4g1 16- 8- 8g1 8c2 16c2 4c2 16- 8g1 8d2 16d2 4d2 16- 8g1 8e2 8g2 8g2 8e2 8c2",
+    "artist": "Westlife",
+    "title": "My Love"
+  },
+  {
+    "tempo": 112,
+    "notation": "4f1 8#g1 16- 16#g1 8c2 8c2 8c2 1- 8c2 8#c2 8c2 8#g1 4#a1 4c2 8- 8c2 8#a1 16#g1 2- 4f1 8#g1 16- 16#g1 8c2 8c2 8c2 8- 4#a1 8#g1 4f1 4- 8- 8c2 8#c2 8c2 8#g1 4#a1 2c2",
+    "artist": "Will Smith",
+    "title": "Men In Black"
+  },
+  {
+    "tempo": 112,
+    "notation": "4a2 4g2 4- 2e1 8- 16a1 16c2 16d2 16c2 8a1 4- 4a2 4g2 4- 4d2 8- 4e2 4- 8- 4a2 4g2 4- 2e1 8- 16a1 16c2 16d2 16c2 8a1 4- 4a2 4g2 4- 4d2 8- 4e2 8- 16a1 16c2 8d2",
+    "artist": "Will Smith",
+    "title": "Miami"
+  },
+  {
+    "tempo": 63,
+    "notation": "16#f1 16e1 16#d1 16e1 4g1 16a1 16g1 16#f1 16g1 4b1 16c2 16b1 16#a1 16b1 16#f2 16e2 16#d2 16e2 16#f2 16e2 16#d2 16e2 4g2 8e2 8g2 32d2 32e2 16#f2 8e2 8d2 8e2 32d2 32e2 16#f2 8e2 8d2 8e2 32d2 32e2 16#f2 8e2 8d2 8#c2 4b1",
+    "artist": "Wolfgang Amadeus Mozart",
+    "title": "Mozart"
+  },
+  {
+    "tempo": 200,
+    "notation": "2#a1 2f1 4- 8#a1 8c2 8d2 8#d2 2f2 2- 4f2 4f2 8#f2 8#g2 2#a2 2- 4#a2 8#a2 8- 8#g2 8#f2 4#g2 8#f2 2f2 2- 2f2 4#d2 8#d2 8f2 2#f2 2- 4f2 4#d2 4#c2 8#c2 8#d2 2f2 2- 4#d2 4#c2 4c2 8c2 8d2 2e2 2- 2g2 1f2",
+    "artist": "Zelda",
+    "title": "Original Theme"
+  },
+  {
+    "tempo": 140,
+    "notation": "8c2 8#d2 8f2 8g2 8c2 8c1 8c2 8c1 8c2 8#d2 8f2 8g2 8#g2 8g2 8#d2 8f2 8f2 8c1 8f2 8#d2 8c1 8g2 8c2 8c1 8c1 8c2 8- 8c2 8- 8c2 8- 8c2",
+    "artist": "Zombie Nation",
+    "title": "Kernkraft 400"
+  }
+]
